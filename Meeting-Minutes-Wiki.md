@@ -1,18 +1,28 @@
-# Meeting Minutes Wiki  
+# Meeting Minutes Wiki 
+
+This document records the minutes of key meetings for the **serranito-hub** project. It outlines the objectives, topics discussed, and conclusions from each meeting to ensure transparency and team alignment.  
 
 ---
 
-## Meeting Minutes 1: Kick-off and Objective Setting  
+## Table of Contents  
+1. [Meeting Minutes 1: Kick-off and Objective Setting](#meeting-minutes-1-kick-off-and-objective-setting)  
+2. [Meeting Minutes 2: Post-Milestone 2 Coordination](#meeting-minutes-2-post-milestone-2-coordination)  
+3. [Meeting Minutes 3: Policy Validation & Issue Management](#meeting-minutes-3-policy-validation--issue-management)  
+4. [Meeting Minutes 4: Post Code Review Session Follow-up](#meeting-minutes-4-post-code-review-session-follow-up)  
 
-### Date  
+---
+
+## Meeting Minutes 1: Kick-off and Objective Setting 
+
+### Date 
 - **October 25, 2024 - 4:00 PM**  
 - **Mode:** Discord  
 
 ---
 
-### Participants  
+### Participants 
 
-#### Serranito-hub-1  
+#### Serranito-hub-1 
 - Marina Calero López  
 - Elena de los Santos Barrera  
 - Daniel Galván Cancio  
@@ -20,7 +30,7 @@
 - Eduardo Robles Russo  
 - Isaac Solís Padilla  
 
-#### Serranito-hub-2  
+#### Serranito-hub-2 
 - Juan García Carballo  
 - Ángel García Escudero  
 - Andrés Francisco García Rivero  
@@ -29,64 +39,64 @@
 
 ---
 
-### Meeting Objective  
+### Meeting Objective 
 
-The goal of this meeting was to:  
+The purpose of this meeting was to:  
 
 1. Initiate the project and define initial objectives.  
-2. Establish the groundwork for effective collaboration among teams.  
-3. Identify the Work Items (WIs) to be undertaken by participants and analyze their complexity to improve task planning.  
+2. Establish foundations for effective collaboration between teams.  
+3. Identify **Work Items (WIs)** for participants and analyze their complexity to support task planning.  
 
 ---
 
-### Topics Discussed  
+### Topics Discussed 
 
 1. **Project Kick-off Definition:**  
-   Defined initial steps to start the project, including strategies, methodologies, and resources.  
+   Defined initial steps to launch the project, including strategies, methodologies, and resource allocation.  
 
 2. **Review of Work Policies:**  
-   Introduced and reviewed proposed work policies for branch management, commits, pull requests, and issue tracking to ensure uniform team operations.  
+   Introduced and reviewed the proposed work policies for branch management, commits, pull requests, and issue tracking to ensure uniform team operations.  
 
 3. **Communication Strategies:**  
-   Reviewed the use of Discord, Google Drive, and alternative communication channels for seamless collaboration.  
+   Discussed the use of Discord, Google Drive, and other communication tools to streamline collaboration.  
 
 4. **Task & Initial Objective Definition:**  
-   Identified priority tasks for the initiation of the project, focusing on short-term objectives to provide clarity on the path toward milestones.  
+   Identified priority tasks as a starting point to clarify team goals and path toward milestones.  
 
 5. **Distribution of Work Items (WIs):**  
-   Discussed preferences and individual strengths to align WIs with participants' comfort and skillsets.  
+   Aligned individual preferences and strengths with tasks to ensure that work is allocated according to each team member's expertise and comfort level.  
 
 ---
 
-### Approved Tools  
+### Approved Tools 
 
-- **Google Drive:** Centralized repository for documentation, deliverables, and meeting minutes.  
-- **Discord:** Main communication tool for meetings and periodic updates.  
-- **WhatsApp:** Used for quick communications and resolving inquiries.  
+The following tools were approved for effective communication and documentation:  
 
----
-
-### Conclusion  
-
-- Initial priorities were established.  
-- Short-term objectives were defined.  
-- Work Items (WIs) were assigned, and communication strategies were laid out to ensure efficient teamwork moving forward.  
+- **Google Drive:** A central repository for documentation, deliverables, and meeting minutes.  
+- **Discord:** The main communication tool for meetings and regular updates.  
+- **WhatsApp:** For quick communications and resolving inquiries.  
 
 ---
 
+### Conclusion 
+
+1. Initial priorities were established.  
+2. Short-term objectives were clearly defined.  
+3. Work Items (WIs) were assigned, and communication strategies were planned to ensure efficient teamwork as the project progresses.  
+
 ---
 
-## Meeting Minutes 2: Post-Milestone 2 Coordination  
+## Meeting Minutes 2: Post-Milestone 2 Coordination 
 
-### Date  
+### Date 
 - **October 23, 2024 - 1:00 PM**  
 - **Mode:** In-person  
 
 ---
 
-### Participants  
+### Participants 
 
-#### Serranito-hub-1  
+#### Serranito-hub-1 
 - Marina Calero López  
 - Elena de los Santos Barrera  
 - Daniel Galván Cancio  
@@ -94,7 +104,7 @@ The goal of this meeting was to:
 - Eduardo Robles Russo  
 - Isaac Solís Padilla  
 
-#### Serranito-hub-2  
+#### Serranito-hub-2 
 - Juan García Carballo  
 - Ángel García Escudero  
 - Andrés Francisco García Rivero  
@@ -103,74 +113,70 @@ The goal of this meeting was to:
 
 ---
 
-### Meeting Objective  
+### Meeting Objective 
 
 The purpose of this meeting was to review the results of **Milestone 2**, identify branch implementation errors, reorganize tasks, and adjust the timeline for improved project planning.  
 
 ---
 
-### Topics Discussed  
+### Topics Discussed 
 
 1. **Branch Errors Review:**  
-   Identified an issue with the `main` branch. Discussed corrective procedures to fix the error and prevent its recurrence.  
+   Identified an issue with the `main` branch and discussed corrective actions to fix and prevent recurrence.  
 
 2. **Time Optimization:**  
-   Evaluated advancing deadlines to avoid project delays during critical milestones.  
+   Evaluated whether advancing deadlines could reduce delays during critical milestones.  
 
 3. **Task Organization:**  
-   Reviewed and redistributed pending tasks to maintain consistent and steady progress toward milestones.  
+   Reviewed pending tasks and redistributed them to maintain consistent progress toward objectives.  
 
 ---
 
-### Conclusion  
+### Conclusion 
 
-- A strategy was defined to address the identified branch errors.  
-- Time management was optimized to ensure timely delivery of milestones.  
-
----
+1. A strategy was defined to address identified branch errors.  
+2. Time management strategies were optimized to ensure milestones are met without delay.  
 
 ---
 
-## Meeting Minutes 3: Policy Validation & Issue Management  
+## Meeting Minutes 3: Policy Validation & Issue Management 
 
-### Date  
+### Date 
 - **November 1, 2024 - 11:00 AM**  
 - **Mode:** Discord  
 
 ---
 
-### Topics Discussed  
+### Topics Discussed 
 
 1. **Branch Policy Validation:**  
-   Policies were validated as per the pre-established section within the work policies document.  
+   Reviewed and confirmed the policies as outlined in the pre-established work policies document.  
 
 2. **Issue Naming Validation:**  
-   The proposed naming convention was confirmed as:  
-type-WI <WI_name>-feature <feature_name> close #XX
-The `close` command will be used in commit messages to automatically close branches upon request.  
+   The proposed naming convention was confirmed as follows:
+	type-WI <WI_name>-feature <feature_name> close #XX
+	The `close` command will automatically close the relevant branch in the repository when included in commit messages.  
 
 3. **Merge Policy Confirmation:**  
-Adopted merge strategy model: **Ship / Show / Ask**.  
+Adopted the **Ship / Show / Ask** merge strategy model.  
 
 4. **Incident Management:**  
 - Issues will now follow a standardized template for consistency. [Template Link](https://github.com/Angelgares/uvlhub/issues/12).  
 - A new template will be created to ensure proper use of labels and task tracking.  
 
 5. **Work Policies Document Update:**  
-Updated the policies document to reflect the proposed changes discussed.  
+Updated the policies document to reflect the latest changes discussed in the meeting.  
 
 6. **Script Reminder:**  
-Emphasized the use of `update_dependencies.sh` for dependency management.  
+Emphasized the continued use of `update_dependencies.sh` for managing dependencies.  
 
 ---
 
 ### Conclusion  
 
-- Policies were validated and adopted.  
-- New incident management actions were confirmed.  
-- Reminders were provided to ensure proper script usage and management of dependencies.  
-
----
+1. Policies were validated and adopted by all participants.  
+2. New incident management procedures were confirmed.  
+3. Reminders were shared about the importance of proper script usage for dependency management.  
 
 ---
 
@@ -203,27 +209,27 @@ Emphasized the use of `update_dependencies.sh` for dependency management.
 
 ### Meeting Objective  
 
-The objective of this meeting was to analyze the results from the code review session conducted by `potaje-hub-1`, identify required corrective actions, and ensure continued progress toward milestones.  
+The purpose of this meeting was to analyze the results from the code review session conducted by `potaje-hub-1`, identify corrective actions, and ensure continued progress toward milestones.  
 
 ---
 
 ### Topics Discussed  
 
 1. **System Evaluation & Testing Results:**  
-Analyzed the source management system review results, highlighting areas for improvement.  
+Analyzed the findings from the source management system review and identified key areas that need attention.  
 
 2. **Defining Corrective Actions:**  
-Identified actions to address and resolve identified system issues and code management concerns.  
+Discussed strategies to address system issues and concerns raised during the code review.  
 
 3. **Prioritization of Deliverables:**  
-Adjusted priorities to ensure consistent progress toward key deliverables and milestones.  
+Adjusted priorities to ensure steady progress toward critical milestones and deliverables.  
 
 ---
 
 ### Conclusion  
 
-- Corrective strategies were established to address the identified issues.  
-- Priorities were adjusted to ensure steady progress toward critical milestones.  
+1. Corrective strategies were established to address the identified system issues.  
+2. Priorities were adjusted to maintain steady progress toward key milestones.  
 
 ---
 
