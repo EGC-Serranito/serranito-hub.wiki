@@ -16,20 +16,20 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
 | Members Serranito-hub1 | Implication |  
 |------|-------------------|
-| Marina Calero López |  |
-| Elena de los Santos Barrera | |
-| Daniel Galván Cancio |  |
-| Lucas Manuel Herencia Solís | |
-| Eduardo Robles Russo | |
-| Isaac Solís Padilla | |
+| Calero López, Marina |  |
+| De los Santos Barrera, Elena | |
+| Galván Cancio, Daniel |  |
+| Herencia Solís, Lucas Manuel | |
+| Robles Russo, Eduardo | |
+| Solís Padilla, Isaac | |
 
 |Members Serranito-hub2| Implication |  
 |------|-------------------|
-| Juan García Carballo        |  |
-  | Ángel García Escudero       |  |
-  | Andrés Francisco García Rivero |  |
-  | Alejandro Pérez Santiago    |  |
-  | Jorge Muñoz Rodríguez       |  | 
+| García Carballo, Juan       |  |
+  | García Escudero, Ángel      |  |
+  | García Rivero, Andrés Francisco |  |
+  | Muñoz Rodríguez, Jorge   |  |
+  | Pérez Santiago, Alejandro      |  | 
 
 ## Links of interest
 * [Code Repository](https://github.com/EGC-Serranito) 
