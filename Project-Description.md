@@ -24,17 +24,17 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
-[](https://github.com/) | HH | XX | YY | ZZ | II | 
+[Calero López, Marina](https://github.com/marcallop7) | HH | XX | YY | ZZ | II | 
+[De los Santos Barrera, Elena](https://github.com/eledebar) | HH | XX | YY | ZZ | II | 
+[García Carballo, Juan](https://github.com/JuaniniGC) | HH | XX | YY | ZZ | II | 
+[García Escudero, Ángel](https://github.com/Angelgares) | HH | XX | YY | ZZ | II | 
+[García Rivero, Andrés Francisco](https://github.com/andgarriv) | HH | XX | YY | ZZ | II | 
+[Galván Cancio, Daniel](https://github.com/Dangalcan) | HH | XX | YY | ZZ | II | 
+[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | HH | XX | YY | ZZ | II | 
+[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | HH | XX | YY | ZZ | II | 
+[Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | XX | YY | ZZ | II | 
+[Robles Russo, Eduardo](https://github.com/edurobrus) | HH | XX | YY | ZZ | II | 
+[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | HH | XX | YY | ZZ | II | 
 TOTAL | tHH  | tXX | tYY | tZZ | tII | 
 
 
