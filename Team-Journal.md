@@ -1,5 +1,3 @@
-# Meeting Minutes Wiki 
-
 This document records the minutes of key meetings for the **serranito-hub** project. It outlines the objectives, topics discussed, and conclusions from each meeting to ensure transparency and team alignment.  
 
 ---
