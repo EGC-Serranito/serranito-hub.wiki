@@ -1,5 +1,10 @@
+<div align=center>
+<img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="600"/>
 
-# Pull Request, Commit, and Branching Methodology
+Evolución y gestión de la configuración
+
+2024/25
+</div>
 
 This document outlines the policies and conventions for managing pull requests, commits, and branches in the repository. Following these guidelines ensures consistency, maintainability, and effective collaboration.
 
