@@ -1,6 +1,10 @@
+<div align=center>
+<img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="600"/>
 
-# Communication Guidelines
+Evolución y gestión de la configuración
 
+2024/25
+</div>
 This document outlines the communication strategies and tools employed during the project to ensure seamless collaboration, clarity, and efficiency among team members.
 
 ---
