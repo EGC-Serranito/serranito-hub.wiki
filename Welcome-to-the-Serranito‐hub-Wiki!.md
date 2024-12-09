@@ -1,13 +1,14 @@
 
 
 <br>
+<div align=center>
+<img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="600"/>
 
-  
-    
-   <div style=" align-items: center;">
-    <img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="500" >
+Evolución y gestión de la configuración
+
+2024/25
 </div>
-  
+
 
 ## Members
 
