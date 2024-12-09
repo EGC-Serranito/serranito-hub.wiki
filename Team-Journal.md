@@ -1,3 +1,11 @@
+<div align=center>
+<img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="600"/>
+
+Evolución y gestión de la configuración
+
+2024/25
+</div>
+
 This document records the minutes of key meetings for the **serranito-hub** project. It outlines the objectives, topics discussed, and conclusions from each meeting to ensure transparency and team alignment.  
 
 ---
