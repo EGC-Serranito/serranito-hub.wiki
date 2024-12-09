@@ -2,12 +2,12 @@
 
 <br>
 
-  <h1 >
-    Welcome to the Serranito-hub Wiki!
+  
+    
    <div style=" align-items: center;">
     <img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="500" >
 </div>
-  </h1>
+  
 
 ## Members
 
