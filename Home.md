@@ -1,4 +1,4 @@
-Welcome to the Serranito‐hub Wiki!
+## Welcome to the Serranito‐hub Wiki!
 
 <br>
 <div align=center>
