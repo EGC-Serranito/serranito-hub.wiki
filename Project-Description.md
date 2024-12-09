@@ -24,17 +24,17 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Calero López, Marina](https://github.com/marcallop7) | HH | XX | YY | ZZ | II | 
-[De los Santos Barrera, Elena](https://github.com/eledebar) | HH | XX | YY | ZZ | II | 
-[García Carballo, Juan](https://github.com/JuaniniGC) | HH | XX | YY | ZZ | II | 
-[García Escudero, Ángel](https://github.com/Angelgares) | HH | XX | YY | ZZ | II | 
-[García Rivero, Andrés Francisco](https://github.com/andgarriv) | HH | XX | YY | ZZ | II | 
-[Galván Cancio, Daniel](https://github.com/Dangalcan) | HH | XX | YY | ZZ | II | 
-[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | HH | XX | YY | ZZ | II | 
-[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | HH | XX | YY | ZZ | II | 
-[Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | XX | YY | ZZ | II | 
-[Robles Russo, Eduardo](https://github.com/edurobrus) | HH | XX | YY | ZZ | II | 
-[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | HH | XX | YY | ZZ | II | 
+[Calero López, Marina](https://github.com/marcallop7) | HH | XX | YY | ZZ | II | View User Profile|
+[De los Santos Barrera, Elena](https://github.com/eledebar) | HH | XX | YY | ZZ | II | Tag Cloud |
+[García Carballo, Juan](https://github.com/JuaniniGC) | HH | XX | YY | ZZ | II | Fakenodo |
+[García Escudero, Ángel](https://github.com/Angelgares) | HH | XX | YY | ZZ | II | Upload, analyse and repair UVL |
+[García Rivero, Andrés Francisco](https://github.com/andgarriv) | HH | XX | YY | ZZ | II | Improve UI |
+[Galván Cancio, Daniel](https://github.com/Dangalcan) | HH | XX | YY | ZZ | II | New testcases | 
+[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | HH | XX | YY | ZZ | II | UVL editor |
+[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | HH | XX | YY | ZZ | II | Sign up validation |
+[Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | XX | YY | ZZ | II | Download all datasets |
+[Robles Russo, Eduardo](https://github.com/edurobrus) | HH | XX | YY | ZZ | II | Bot integration |
+[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | HH | XX | YY | ZZ | II | Dashboard |
 TOTAL | tHH  | tXX | tYY | tZZ | tII | 
 
 
