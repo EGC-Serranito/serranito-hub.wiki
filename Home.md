@@ -31,7 +31,7 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
   | Alejandro Pérez Santiago    |  |
   | Jorge Muñoz Rodríguez       |  | 
 
-## Links of interest:
+## Links of interest
 * [Code Repository](https://github.com/EGC-Serranito) 
 
 
