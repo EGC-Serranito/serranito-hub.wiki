@@ -3,6 +3,8 @@
 
 Evolución y gestión de la configuración
 
+Grupo 1
+
 2024/25
 </div>
 This document outlines the communication strategies and tools employed during the project to ensure seamless collaboration, clarity, and efficiency among team members.
