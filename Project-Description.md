@@ -4,6 +4,8 @@
 
 Evolución y gestión de la configuración
 
+Grupo 1
+
 2024/25
 </div>
 
@@ -43,8 +45,8 @@ The table contains information about each project member and the total as follow
 * Issues: only count issues managed within the project and that have been managed by the team
 * Work Item: main WI that the project member has taken charge of
 
-## Executive Summary (800 words approximately)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar)
+## Executive Summary 
+Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar) (800 palabras aproximadamente)
 
 ## System Description
 
@@ -68,7 +70,8 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 
 ---
-## Overview of the Development Process (1.500 palabras aproximadamente)
+## Overview of the Development Process 
+(1.500 palabras aproximadamente)
 ### Methodology
 
 
@@ -225,7 +228,8 @@ Following these guidelines will ensure a smooth and efficient development proces
 [Back Team Police](#team-policies)
 
 ---
-## Development Environment (800 palabras aproximadamente)
+## Development Environment
+ (800 palabras aproximadamente)
 
 ---
 ## Change Proposal Exercise
