@@ -56,47 +56,46 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 [Back to Index](#index)
 
-## Features
+## 3.1 Features
 
 
 
 [Back to Index](#index)
 
-## System Architecture
+## 3.2 System Architecture
 
 
 
 
 [Back to Index](#index)
 
-## Relationship with Subsystems
+## 3.3 Relationship with Subsystems
 
 
 [Back to Index](#index)
 
-## Changes Made
+## 3.4 Changes Made
 
 
 [Back to Index](#index)
 
----
 # 4. Overview of the Development Process 
 (1.500 palabras aproximadamente)
 
 [Back to Index](#index)
 
-## Methodology
+## 4.1 Methodology
 
 
 [Back to Index](#index)
 
-## Team Policies
-1. [Issues Policy](#issues-policy)
-2. [Branching Policy](#branching-policy)
-3. [Commit Policy](#commit-policy)
-4. [Pull Request Policy](#pull-request-policy)
+## 4.2 Team Policies
+1. [Issues Policy](#421-issues-policy)
+2. [Branching Policy](#422-branching-policy)
+3. [Commit Policy](#423-commit-policy)
+4. [Pull Request Policy](#424-pull-request-policy)
 
-## Issues Policy
+## 4.2.1 Issues Policy
 
 **Format**:  
 `WI <work_item_name>-feature <functionality>`
@@ -144,10 +143,10 @@ A detailed template has been designed at the .github/ISSUE_TEMPLATE/bug-report.y
 
 **Note**: All commit messages must be written in **English**.
 
-[Back Team Police](#team-policies)
+[Back Team Police](#42-team-policies)
 or [Back to Index](#index)
 
-## Branching Policy
+## 4.2.2 Branching Policy
 
 The repository follows a structured branching model to streamline development and integration.
 
@@ -178,10 +177,10 @@ Feature branches are created for specific tasks or features. They follow this na
 - Long-lived branches must be frequently updated with the latest changes from `develop`.
 - Branches should be **closed** upon successful merge.
 
-[Back Team Police](#team-policies)
+[Back Team Police](#42-team-policies)
 or [Back to Index](#index)
 
-## Commit Policy
+## 4.2.3 Commit Policy
 
 Commits are structured to maintain clarity and traceability.
 
@@ -207,10 +206,10 @@ Commits are structured to maintain clarity and traceability.
 - `[feat]: Improve view dataset GUI`
 - `[fix]: Resolve bug in create dataset`
 
-[Back Team Police](#team-policies)
+[Back Team Police](#42-team-policies)
 or [Back to Index](#index)
 
-## Pull Request Policy
+## 4.2.4 Pull Request Policy
 
 Pull requests (PRs) are essential for integrating changes into the main branches.
 
@@ -241,7 +240,7 @@ To link and automatically close issues, include the following in the PR descript
 
 Following these guidelines will ensure a smooth and efficient development process. If you have any questions, refer to the project lead or team documentation.
 
-[Back Team Police](#team-policies)
+[Back Team Police](#42-team-policies)
 or [Back to Index](#index)
 
 # 5. Development Environment
