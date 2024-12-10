@@ -9,27 +9,24 @@ Grupo 1
 </div>
 This document outlines the communication strategies and tools employed during the project to ensure seamless collaboration, clarity, and efficiency among team members.
 
----
 
 ## Table of Contents
-1. [Communication Channels](#communication-channels)
-   - [In-Person Meetings](#in-person-meetings)
-   - [Discord](#discord)
-   - [WhatsApp Groups](#whatsapp-groups)
-2. [Collaboration Tools](#collaboration-tools)
-   - [Google Drive](#google-drive)
-   - [GitHub](#github)
-   - [Email](#email)
-3. [Hybrid Communication Model](#hybrid-communication-model)
-4. [Communication Principles](#communication-principles)
+1. [Communication Channels](#1-communication-channels)
+   - [In-Person Meetings](#12-in-person-meetings)
+   - [Discord](#13-discord)
+   - [WhatsApp Groups](#14-whatsapp-groups)
+2. [Collaboration Tools](#2-collaboration-tools)
+   - [Google Drive](#21-google-drive)
+   - [GitHub](#22-github)
+   - [Email](#23-email)
+3. [Hybrid Communication Model](#3-hybrid-communication-model)
+4. [Communication Principles](#3-communication-principles)
 
----
-
-## Communication Channels
+## 1. Communication Channels
 
 Effective communication was a key aspect of the project's success. The team utilized multiple communication channels to ensure transparency, ease of task delegation, and collaboration.
 
-### In-Person Meetings  
+### 1.2 In-Person Meetings  
 Face-to-face interactions formed an essential part of our strategy to foster team alignment, discuss milestones, and address roadblocks. These meetings were critical opportunities to:  
 - Discuss progress, define objectives, and monitor deliverables.  
 - Resolve challenges in a collaborative environment.  
@@ -37,9 +34,8 @@ Face-to-face interactions formed an essential part of our strategy to foster tea
 
 Regular in-person meetings were scheduled at key project phases to ensure all team members were aligned and aware of their responsibilities.
 
----
 
-### Discord  
+### 1.3 Discord  
 Discord was adopted as our main online communication platform, chosen for its ease of use, real-time messaging capabilities, and versatility. It allowed us to:  
 - Hold **voice and video calls** for collaborative problem-solving.  
 - Utilize **organized text channels** for focused and efficient team discussions.  
@@ -47,9 +43,8 @@ Discord was adopted as our main online communication platform, chosen for its ea
 
 Discord provided flexibility and maintained team cohesion, even during remote working periods.
 
----
 
-### WhatsApp Groups  
+### 1.4 WhatsApp Groups  
 For streamlined communication, the team established three WhatsApp groups:  
 1. **General Group:** A shared group for both *Serranito-1* and *Serranito-2*.  
    - Used for sharing updates and announcements.  
@@ -61,13 +56,12 @@ For streamlined communication, the team established three WhatsApp groups:
 
 The WhatsApp groups proved indispensable for quick decision-making and resolving time-sensitive doubts.
 
----
 
-## Collaboration Tools
+## 2. Collaboration Tools
 
 We relied on a variety of collaboration tools to keep documents centralized, streamline workflows, and maintain version control.
 
-### Google Drive  
+### 2.1 Google Drive  
 Google Drive was the main repository for storing and sharing important project documentation. Its collaborative editing features ensured team members could work on shared files simultaneously. Key features and uses of Google Drive included:  
 - **Document Sharing:** Centralized location for key documents like meeting notes, design plans, technical reports, and deliverables.  
 - **Real-Time Collaboration:** Allowed multiple users to edit documents at the same time, improving efficiency.  
@@ -76,23 +70,19 @@ Google Drive was the main repository for storing and sharing important project d
 
 Google Drive's accessibility and ease of use enhanced productivity and allowed for real-time updates on shared documents.
 
----
 
-### GitHub  
+### 2.2 GitHub  
 GitHub played a vital role in the technical collaboration and version control of the project's codebase. The platform facilitated:  
 - **Issue Tracking:** Allowing team members to identify, assign, and track tasks and bugs easily.  
 - **Code Review:** Through Pull Requests (PRs), team members could review each other's code contributions before integration.  
 - **Documentation:** GitHub also hosted important project documentation for transparency and ease of access.  
 
----
 
-### Email  
+### 2.3 Email  
 Although email was not the primary communication tool for team coordination, it was utilized for contacting professors to resolve doubts, clarify requirements, and obtain guidance when necessary. 
 
 
----
-
-## Hybrid Communication Model
+## 3. Hybrid Communication Model
 
 The team adopted a **hybrid communication approach**, integrating both traditional and digital communication methods to ensure flexibility and clarity. This model included:  
 - Regular **in-person meetings** to align the team on goals and objectives.  
@@ -101,9 +91,8 @@ The team adopted a **hybrid communication approach**, integrating both tradition
 
 This approach maximized team productivity while ensuring that communication remained transparent, accessible, and efficient for all members.
 
----
 
-## Communication Principles
+## 4. Communication Principles
 
 To maintain effective communication throughout the project, the team adhered to the following principles:  
 
