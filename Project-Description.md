@@ -9,7 +9,7 @@ Grupo 1
 2024/25
 </div>
 
-<h2>Index</h2>
+# Index
 
 1.   [Project Indicators](#1-project-indicators)
 2.   [Executive Summary](#2-executive-summary)
@@ -19,7 +19,7 @@ Grupo 1
 6.   [Change Proposal Exercise](#6-change-proposal-exercise)
 7.   [Conclusions and Future Work](#7-conclusions-and-future-work)
 
-## 1. Project Indicators
+# 1. Project Indicators
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -47,50 +47,50 @@ The table contains information about each project member and the total as follow
 
 [Back to Index](#index)
 
-## 2. Executive Summary 
+# 2. Executive Summary 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar) (800 palabras aproximadamente)
 
 [Back to Index](#index)
 
-## 3. System Description
+# 3. System Description
 
 [Back to Index](#index)
 
-### Features
-
-
-
-[Back to Index](#index)
-
-### System Architecture
-
+## Features
 
 
 
 [Back to Index](#index)
 
-### Relationship with Subsystems
+## System Architecture
+
+
 
 
 [Back to Index](#index)
 
-### Changes Made
+## Relationship with Subsystems
+
+
+[Back to Index](#index)
+
+## Changes Made
 
 
 [Back to Index](#index)
 
 ---
-## 4. Overview of the Development Process 
+# 4. Overview of the Development Process 
 (1.500 palabras aproximadamente)
 
 [Back to Index](#index)
 
-### Methodology
+## Methodology
 
 
 [Back to Index](#index)
 
-### Team Policies
+## Team Policies
 1. [Issues Policy](#issues-policy)
 2. [Branching Policy](#branching-policy)
 3. [Commit Policy](#commit-policy)
@@ -244,18 +244,15 @@ Following these guidelines will ensure a smooth and efficient development proces
 [Back Team Police](#team-policies)
 or [Back to Index](#index)
 
----
-## 5. Development Environment
+# 5. Development Environment
  (800 palabras aproximadamente)
 
 [Back to Index](#index)
 
----
-## 6. Change Proposal Exercise
+# 6. Change Proposal Exercise
 
 [Back to Index](#index)
 
----
-## 7. Conclusions and Future Work
+# 7. Conclusions and Future Work
 
 [Back to Index](#index)
