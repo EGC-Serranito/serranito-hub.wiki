@@ -78,7 +78,7 @@ The table contains information about each project member and the total as follow
 ### Team Policies
 
 
-### Development Environment (800 palabras aproximadamente)
+## Development Environment (800 palabras aproximadamente)
 
 ### Change Proposal Exercise
 
