@@ -11,15 +11,15 @@ Grupo 1
 
 <h2>Index</h2>
 
-*  [Project Indicators](#project-indicators)
-*  [Executive Summary](#executive-summary)
-*  [System Description](#system-description)
-*  [Overview of the Development Process](#overview-of-the-development-process)
-*  [Development Environment](#development-environment)
-*  [Change Proposal Exercise](#change-proposal-exercise)
-*  [Conclusions and Future Work](#conclusions-and-future-work)
+1.   [Project Indicators](#1-project-indicators)
+2.   [Executive Summary](#2-executive-summary)
+3.   [System Description](#3-system-description)
+4.   [Overview of the Development Process](#4-overview-of-the-development-process)
+5.   [Development Environment](#5-development-environment)
+6.   [Change Proposal Exercise](#6-change-proposal-exercise)
+7.   [Conclusions and Future Work](#7-conclusions-and-future-work)
 
-## Project Indicators
+## 1. Project Indicators
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -45,36 +45,50 @@ The table contains information about each project member and the total as follow
 * Issues: only count issues managed within the project and that have been managed by the team
 * Work Item: main WI that the project member has taken charge of
 
-## Executive Summary 
+[Back to Index](#index)
+
+## 2. Executive Summary 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar) (800 palabras aproximadamente)
 
-## System Description
+[Back to Index](#index)
+
+## 3. System Description
+
+[Back to Index](#index)
 
 ### Features
 
 
 
+[Back to Index](#index)
 
 ### System Architecture
 
 
 
 
+[Back to Index](#index)
 
 ### Relationship with Subsystems
 
 
+[Back to Index](#index)
 
 ### Changes Made
 
 
+[Back to Index](#index)
 
 ---
-## Overview of the Development Process 
+## 4. Overview of the Development Process 
 (1.500 palabras aproximadamente)
+
+[Back to Index](#index)
+
 ### Methodology
 
 
+[Back to Index](#index)
 
 ### Team Policies
 1. [Issues Policy](#issues-policy)
@@ -131,6 +145,7 @@ A detailed template has been designed at the .github/ISSUE_TEMPLATE/bug-report.y
 **Note**: All commit messages must be written in **English**.
 
 [Back Team Police](#team-policies)
+or [Back to Index](#index)
 
 ## Branching Policy
 
@@ -164,7 +179,7 @@ Feature branches are created for specific tasks or features. They follow this na
 - Branches should be **closed** upon successful merge.
 
 [Back Team Police](#team-policies)
-
+or [Back to Index](#index)
 
 ## Commit Policy
 
@@ -193,6 +208,7 @@ Commits are structured to maintain clarity and traceability.
 - `[fix]: Resolve bug in create dataset`
 
 [Back Team Police](#team-policies)
+or [Back to Index](#index)
 
 ## Pull Request Policy
 
@@ -226,13 +242,20 @@ To link and automatically close issues, include the following in the PR descript
 Following these guidelines will ensure a smooth and efficient development process. If you have any questions, refer to the project lead or team documentation.
 
 [Back Team Police](#team-policies)
+or [Back to Index](#index)
 
 ---
-## Development Environment
+## 5. Development Environment
  (800 palabras aproximadamente)
 
----
-## Change Proposal Exercise
+[Back to Index](#index)
 
 ---
-## Conclusions and Future Work
+## 6. Change Proposal Exercise
+
+[Back to Index](#index)
+
+---
+## 7. Conclusions and Future Work
+
+[Back to Index](#index)
