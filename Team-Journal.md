@@ -3,6 +3,8 @@
 
 Evolución y gestión de la configuración
 
+Grupo 1
+
 2024/25
 </div>
 
