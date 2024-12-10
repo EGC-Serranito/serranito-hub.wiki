@@ -9,16 +9,13 @@ Evolución y gestión de la configuración
 
 <h2>Index</h2>
 
-1. [Executive Summary](#executive-summary)
-2. [Project Indicators](#project-indicators)
-3. [System Description](#system-description)
-4. [Overview of the Development Process](#overview-of-the-development-process)
-5. [Development Environment](#development-environment)
-6. [Change Proposal Exercise](#change-proposal-exercise)
-7. [Conclusions and Future Work](#conclusions-and-future-work)
-
-## Executive Summary (800 words approximately)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar)
+*  [Project Indicators](#project-indicators)
+*  [Executive Summary](#executive-summary)
+*  [System Description](#system-description)
+*  [Overview of the Development Process](#overview-of-the-development-process)
+*  [Development Environment](#development-environment)
+*  [Change Proposal Exercise](#change-proposal-exercise)
+*  [Conclusions and Future Work](#conclusions-and-future-work)
 
 ## Project Indicators
 
@@ -46,41 +43,192 @@ The table contains information about each project member and the total as follow
 * Issues: only count issues managed within the project and that have been managed by the team
 * Work Item: main WI that the project member has taken charge of
 
+## Executive Summary (800 words approximately)
+Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar)
+
 ## System Description
 
 ### Features
 
 
 
----
 
 ### System Architecture
 
 
 
----
+
 
 ### Relationship with Subsystems
 
 
 
----
-
 ### Changes Made
 
 
 
+---
 ## Overview of the Development Process (1.500 palabras aproximadamente)
 ### Methodology
 
 
 
 ### Team Policies
+1. [Issues Policy](#issues-policy)
+2. [Branching Policy](#branching-policy)
+3. [Commit Policy](#commit-policy)
+4. [Pull Request Policy](#pull-request-policy)
+
+## Issues Policy
+
+**Format**:  
+`WI <work_item_name>-feature <functionality>`
+
+- `<work_item_name>`: The name of the Work Item (WI).
+- `<functionality>`: The specific functionality being implemented.
+
+It is mandatory that each issue be assigned to one or more members of the work team, as well as the use of labels to determine the scope of the issue. An issue must have at **least three labels**: one that indicates the **degree of difficulty** of the task, another that determines the **importance for merging the changes** and another that indicates the **priority** in order of importance.
+
+**Examples**:
+- Work Item: *Download all datasets* with functionality *GitHub dataset upload*  
+  `WI download all datasets-feature github dataset upload`
+- Work Item: *Sign up validation* with functionality *email verification*  
+  `WI sign up validation-email verification`
+
+### Change Managements
+
+A detailed template has been designed at the path .github/ISSUE_TEMPLATE/issue-report.yml. This template is structured to collect the essential information for defining the issues. The different fields of the template are listed below (words in bold are mandatory):
+
+* **Summary**
+* **Detaild description**
+* **Priority**
+* Addictional details (Optional)
+
+### Incident Managements
+
+A detailed template has been designed at the .github/ISSUE_TEMPLATE/bug-report.yml path. This template is structured to collect essential information for correct bug resolution. The different fields of the template are listed below (words in bold are mandatory):
+
+* **Summary**
+* **Steps to reproduce**
+* **Expected result** and **actual result**
+* **Priority**
+* **Attachments**
+* **Environments**
+   - Operating system
+   - Browser
+   - Apllication version
+   - Other details
+
+**Format**:  
+`[BUG] - WI <work_item_name>-feature <functionality>`
+
+- `<work_item_name>`: The name of the Work Item (WI).
+- `<functionality>`: The specific functionality being implemented.
+
+**Note**: All commit messages must be written in **English**.
+
+[Back Team Police](#team-policies)
+
+## Branching Policy
+
+The repository follows a structured branching model to streamline development and integration.
+
+### Main Branches
+- **`main`**: The primary branch for production releases.
+- **`develop`**: The branch for continuous integration and pre-production testing.
+
+### Feature Branches
+Feature branches are created for specific tasks or features. They follow this naming convention:
+
+**Format**:  
+`WI_<work_item_name>/feature_<functionality>`
+
+- `<work_item_name>`: The name of the Work Item (WI).
+- `<functionality>`: The specific functionality being implemented.
+
+`BUG_<BUG_name>`
+- `BUG`: Incident resolution branches.
+
+**Examples**:
+- Work Item: *Download all datasets* with functionality *GitHub dataset upload*  
+  `WI_download_all_datasets/feature_github_dataset_upload`
+- Work Item: *Sign up validation* with functionality *email verification*  
+  `WI_sign_up_validation/feature_email_verification`
+
+**Guidelines**:
+- Feature branches should have a **short lifespan**, ideally less than a week.
+- Long-lived branches must be frequently updated with the latest changes from `develop`.
+- Branches should be **closed** upon successful merge.
+
+[Back Team Police](#team-policies)
 
 
+## Commit Policy
+
+Commits are structured to maintain clarity and traceability.
+
+### Commit Message Structure
+**Format**:  
+`<type>: <imperative verb> <description>`
+
+### Types of Commits
+- **feat**: Add new functionality.
+- **fix**: Correct an error.
+- **chore**: Routine maintenance tasks.
+- **test**: Add or fix tests.
+- **docs**: Update documentation.
+- **ci**: Changes related to Continuous Integration.
+- **style**: Code formatting or readability improvements.
+- **refactor**: Code changes that do not alter functionality.
+- **revert**: Revert a previous commit.
+
+**Note**: All commit messages must be written in **English**.
+
+### Examples
+- `[ci]: Create commits validation`
+- `[feat]: Improve view dataset GUI`
+- `[fix]: Resolve bug in create dataset`
+
+[Back Team Police](#team-policies)
+
+## Pull Request Policy
+
+Pull requests (PRs) are essential for integrating changes into the main branches.
+
+### PR Structure
+**Format**:  
+`<type>-WI <work_item_name>-feature <functionality>`
+
+### Types of PRs
+* **ship**: Routine changes in development branches (no PR required). Minimal CI validation.
+* **show**: Merge feature branches into `develop` for simple or intermediate tasks. Requires:
+   - More stringent automatic CI validations
+   - PR approval
+* **ask**: High-complexity tasks or merges into `main`. Requires:
+   - Full CI validations
+   - **At least two reviews**, preferably three for critical changes.
+
+### Automated Issue Closure
+To link and automatically close issues, include the following in the PR description:
+
+**Format**:  
+`Closes #[issue_number]`
+
+**Example**:
+- Work Item: *Download all datasets* with functionality *GitHub dataset upload*  
+  PR: `show-WI download all datasets-feature github dataset upload`
+
+---
+
+Following these guidelines will ensure a smooth and efficient development process. If you have any questions, refer to the project lead or team documentation.
+
+[Back Team Police](#team-policies)
+
+---
 ## Development Environment (800 palabras aproximadamente)
 
-### Change Proposal Exercise
+---
+## Change Proposal Exercise
 
-
-### Conclusions and Future Work
+---
+## Conclusions and Future Work
