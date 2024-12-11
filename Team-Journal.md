@@ -116,7 +116,8 @@ The following tools were approved for effective communication and documentation:
 |2024-01-02| Short-term objectives were clearly defined   |
 |2024-01-03| Work Items (WIs) were assigned, and communication strategies were planned to ensure efficient teamwork as the project progresses  |
 
-[Back to Menutes Index](#index)
+[Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
+
 ## Minutes 2024-02
 
 ### Date 
@@ -164,13 +165,13 @@ The purpose of this meeting was to review the results of **Milestone 2**, identi
 |2024-02-01| A strategy was defined to address identified branch errors  |
 |2024-02-02| Time management strategies were optimized to ensure milestones are met without delay   |
 
+[Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
+
 ## Minutes 2024-03
 
 ### Date 
 - **November 1, 2024 - 11:00 AM**  
 - **Mode:** Discord  
-
----
 
 ### Topics Discussed 
 
@@ -204,14 +205,13 @@ Emphasized the continued use of `update_dependencies.sh` for managing dependenci
 |2024-03-02| New incident management procedures were confirmed   |
 |2024-03-03| Reminders were shared about the importance of proper script usage for dependency management  |
 
+[Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
 
 ## Minutes 2024-04  
 
 ### Date  
 - **October 27, 2024 - 1:00 PM**  
 - **Mode:** In-person  
-
----
 
 ### Participants  
 
@@ -230,13 +230,11 @@ Emphasized the continued use of `update_dependencies.sh` for managing dependenci
 - Jorge Muñoz Rodríguez  
 - Alejandro Pérez Santiago  
 
----
 
 ### Meeting Objective  
 
 The purpose of this meeting was to analyze the results from the code review session conducted by `potaje-hub-1`, identify corrective actions, and ensure continued progress toward milestones.  
 
----
 
 ### Topics Discussed  
 
@@ -256,5 +254,5 @@ Adjusted priorities to ensure steady progress toward critical milestones and del
 |2024-04-01| Corrective strategies were established to address the identified system issues  |
 |2024-04-02| Priorities were adjusted to maintain steady progress toward key milestones |
 
----
+[Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
 
