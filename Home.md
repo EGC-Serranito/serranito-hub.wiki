@@ -12,7 +12,7 @@ Grupo 1
 </div>
 
 
-## Members
+# Members
 
 This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
@@ -32,9 +32,6 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
   | [García Rivero, Andrés Francisco](https://github.com/andgarriv) |  |
   | [Muñoz Rodríguez, Jorge](https://github.com/jormunrod)   |  |
   | [Pérez Santiago, Alejandro](https://github.com/alepez12)   |  | 
-
-## Links of interest
-* [Code Repository](https://github.com/EGC-Serranito) 
 
 
 
