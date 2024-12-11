@@ -10,23 +10,52 @@ Grupo 1
 
 This document records the minutes of key meetings for the **serranito-hub** project. It outlines the objectives, topics discussed, and conclusions from each meeting to ensure transparency and team alignment.  
 
----
+# Members
 
-## Table of Contents  
-1. [Meeting Minutes 1: Kick-off and Objective Setting](#meeting-minutes-1-kick-off-and-objective-setting)  
-2. [Meeting Minutes 2: Post-Milestone 2 Coordination](#meeting-minutes-2-post-milestone-2-coordination)  
-3. [Meeting Minutes 3: Policy Validation & Issue Management](#meeting-minutes-3-policy-validation--issue-management)  
-4. [Meeting Minutes 4: Post Code Review Session Follow-up](#meeting-minutes-4-post-code-review-session-follow-up)  
+This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
----
+| Members Serranito-hub-1 |  
+|------|
+| [Calero López, Marina](https://github.com/marcallop7) |  
+| [De los Santos Barrera, Elena](https://github.com/eledebar) | 
+| [Galván Cancio, Daniel](https://github.com/Dangalcan) |  
+| [Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 
+| [Robles Russo, Eduardo](https://github.com/edurobrus) | 
+| [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 
 
-## Meeting Minutes 1: Kick-off and Objective Setting 
+|Members Serranito-hub-2|   
+|------|
+| [García Carballo, Juan](https://github.com/JuaniniGC)  |  
+  | [García Escudero, Ángel](https://github.com/Angelgares)      |  
+  | [García Rivero, Andrés Francisco](https://github.com/andgarriv) |  
+  | [Muñoz Rodríguez, Jorge](https://github.com/jormunrod)   |  
+  | [Pérez Santiago, Alejandro](https://github.com/alepez12)   |  
+
+# Summary of total meetings spent on the team
+
+|Statistics|
+|-|
+|Total meetings: 4|
+|Total face-to-face meetings: 2|
+|Total virtual meetings: 4|
+|Total time spent in face-to-face meetings: 1h 32min|
+|Total time spent in virtual meetings: 1h 22min|
+
+
+
+# Minutes of agreements from meetings in which important decisions were made
+1. [Minutes 2024-01](#minutes-2024-01)  
+2. [Minutes 2024-02](#minutes-2024-02)  
+3. [Minutes 2024-03](#minutes-2024-03)  
+4. [Minutes 2024-04](#minutes-2024-04)  
+
+
+## Minutes 2024-01
 
 ### Date 
 - **October 25, 2024 - 4:00 PM**  
 - **Mode:** Discord  
 
----
 
 ### Participants 
 
@@ -45,8 +74,6 @@ This document records the minutes of key meetings for the **serranito-hub** proj
 - Jorge Muñoz Rodríguez  
 - Alejandro Pérez Santiago  
 
----
-
 ### Meeting Objective 
 
 The purpose of this meeting was to:  
@@ -54,8 +81,6 @@ The purpose of this meeting was to:
 1. Initiate the project and define initial objectives.  
 2. Establish foundations for effective collaboration between teams.  
 3. Identify **Work Items (WIs)** for participants and analyze their complexity to support task planning.  
-
----
 
 ### Topics Discussed 
 
@@ -74,8 +99,6 @@ The purpose of this meeting was to:
 5. **Distribution of Work Items (WIs):**  
    Aligned individual preferences and strengths with tasks to ensure that work is allocated according to each team member's expertise and comfort level.  
 
----
-
 ### Approved Tools 
 
 The following tools were approved for effective communication and documentation:  
@@ -84,23 +107,21 @@ The following tools were approved for effective communication and documentation:
 - **Discord:** The main communication tool for meetings and regular updates.  
 - **WhatsApp:** For quick communications and resolving inquiries.  
 
----
 
-### Conclusion 
+### Agreement
 
-1. Initial priorities were established.  
-2. Short-term objectives were clearly defined.  
-3. Work Items (WIs) were assigned, and communication strategies were planned to ensure efficient teamwork as the project progresses.  
+| Agreement | Description |
+| ------------- | ------------- |
+|2024-01-01| Initial priorities were established  |
+|2024-01-02| Short-term objectives were clearly defined   |
+|2024-01-03| Work Items (WIs) were assigned, and communication strategies were planned to ensure efficient teamwork as the project progresses  |
 
----
-
-## Meeting Minutes 2: Post-Milestone 2 Coordination 
+[Back to Menutes Index](#index)
+## Minutes 2024-02
 
 ### Date 
 - **October 23, 2024 - 1:00 PM**  
 - **Mode:** In-person  
-
----
 
 ### Participants 
 
@@ -119,13 +140,11 @@ The following tools were approved for effective communication and documentation:
 - Jorge Muñoz Rodríguez  
 - Alejandro Pérez Santiago  
 
----
 
 ### Meeting Objective 
 
 The purpose of this meeting was to review the results of **Milestone 2**, identify branch implementation errors, reorganize tasks, and adjust the timeline for improved project planning.  
 
----
 
 ### Topics Discussed 
 
@@ -138,16 +157,14 @@ The purpose of this meeting was to review the results of **Milestone 2**, identi
 3. **Task Organization:**  
    Reviewed pending tasks and redistributed them to maintain consistent progress toward objectives.  
 
----
+### Agreement
 
-### Conclusion 
+| Agreement | Description |
+| ------------- | ------------- |
+|2024-02-01| A strategy was defined to address identified branch errors  |
+|2024-02-02| Time management strategies were optimized to ensure milestones are met without delay   |
 
-1. A strategy was defined to address identified branch errors.  
-2. Time management strategies were optimized to ensure milestones are met without delay.  
-
----
-
-## Meeting Minutes 3: Policy Validation & Issue Management 
+## Minutes 2024-03
 
 ### Date 
 - **November 1, 2024 - 11:00 AM**  
@@ -178,17 +195,17 @@ Updated the policies document to reflect the latest changes discussed in the mee
 6. **Script Reminder:**  
 Emphasized the continued use of `update_dependencies.sh` for managing dependencies.  
 
----
 
-### Conclusion  
+### Agreement
 
-1. Policies were validated and adopted by all participants.  
-2. New incident management procedures were confirmed.  
-3. Reminders were shared about the importance of proper script usage for dependency management.  
+| Agreement | Description |
+| ------------- | ------------- |
+|2024-03-01| Policies were validated and adopted by all participants  |
+|2024-03-02| New incident management procedures were confirmed   |
+|2024-03-03| Reminders were shared about the importance of proper script usage for dependency management  |
 
----
 
-## Meeting Minutes 4: Post Code Review Session Follow-up  
+## Minutes 2024-04  
 
 ### Date  
 - **October 27, 2024 - 1:00 PM**  
@@ -232,12 +249,12 @@ Discussed strategies to address system issues and concerns raised during the cod
 3. **Prioritization of Deliverables:**  
 Adjusted priorities to ensure steady progress toward critical milestones and deliverables.  
 
----
+### Agreement
 
-### Conclusion  
-
-1. Corrective strategies were established to address the identified system issues.  
-2. Priorities were adjusted to maintain steady progress toward key milestones.  
+| Agreement | Description |
+| ------------- | ------------- |
+|2024-04-01| Corrective strategies were established to address the identified system issues  |
+|2024-04-02| Priorities were adjusted to maintain steady progress toward key milestones |
 
 ---
 
