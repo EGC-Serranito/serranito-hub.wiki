@@ -279,7 +279,7 @@ The following extensions are required for the project to work properly:
 
 * **Flake8**: This extension is used to perform static code analysis on Python projects. It combines the functionalities of tools such as PyFlakes, pycodestyle, and optionally McCabe to identify syntax errors, style issues, and complexity metrics in code.
 
-Some of the extensions that help but are not essential are:
+Some of the extensions that help but aren't essential are:
 
 * **Pylance**: This extension is an advanced tool for Python development that significantly improves the editor experience by providing static code analysis and advanced auto-completion features. It is an add-on to the native Python support in VS Code and uses the Pyright Python analysis engine.
 
@@ -340,6 +340,23 @@ or [Back to Index](#index)
 
 ## 5.4 Tests
 
+We have used several test design strategies following the criterion of syntactic coverage (covering the largest number of lines of code possible)
+
+The ones we have used have been equivalent sets, dividing the application into testable modules, and we have mixed it with the CRUD test (create, read, modify, read, delete, read) and with the study of limit values, testing the maximum values ​​allowed.
+
+On the other hand, the technique based on known errors was also applied, that is, focusing on the parts that we know are most susceptible to failures.
+
+We have distinguished between several types of tests:
+
+* **Unit tests**: to test specific functionalities and methods in isolation.
+
+* **Integration tests**: to ensure good connection and communication between components.
+
+* **Interface tests**: to test the frontend and the system as a whole using Selenium.
+
+* **Load tests**: using Locust to study the performance of the application.
+
+Finally, we have automated the unit tests so that they are executed in the workflows when committing to `develop` and `main`
 
 [Development Environment](#5-development-environment)
 or [Back to Index](#index)
