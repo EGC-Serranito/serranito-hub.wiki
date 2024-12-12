@@ -35,7 +35,9 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
 
 
+
 # Links of interest
 
 * [Deployed system](https://serranito-hub.onrender.com/)
+* [Code repository](https://github.com/EGC-Serranito/serranito-hub)
 
