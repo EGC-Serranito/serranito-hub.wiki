@@ -297,8 +297,8 @@ These are some extensions that are essential but highly recommended:
 
 ### Operating System
 
-All members of the Serranito-Hub team have been working on Ubuntu 22.04 since the uvlhub repository is not prepared to support Windows, so the entire team decided to make a partition and do it on Ubuntu (the way to make the partition can be seen in the repository's [here](https://github.com/EGC-Serranito/serranito-hub?tab=readme-ov-file#serranito-hub)).
-
+All members of the Serranito-Hub team have been working on Ubuntu 22.04 since the uvlhub repository is not prepared to support Windows, so the entire team decided to make a partition and do it on Ubuntu (the way to make the partition can be seen in the repository's [here](https://github.com/EGC-Serranito/serranito-hub?tab=readme-ov-file#ubuntu-partition-manual)).
+tab=readme-ov-file#ubuntu-partition-manual
 [Development Environment](#5-development-environment)
 or [Back to Index](#index)
 
