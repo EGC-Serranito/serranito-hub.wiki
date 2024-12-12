@@ -259,8 +259,10 @@ For the development environment we will discuss the following points:
 
 1. [Environment](#51-environments)
 2. [Database](#52-database)
-3. [Framework](#53-framework)
-4. [Deployment](#54-deployment)
+3. [Library](#53-library)
+pytest, selenium, 
+4. [Tools](#54-tools)
+vanguard, zenodo, flask
 5. [Tests](#55-tests)
 
 ## 5.1 Environments
@@ -286,15 +288,27 @@ Some of the extensions that help but are not essential are:
 
 * **Black Formatter**: This extension is used to simplify and standardize file editing by removing or adjusting blank lines in your code or text. Although it is a simple tool, it is useful for maintaining clean and consistent formatting in project files.
 
-###Operating System
+### Operating System
 
-All members of the Serranito-Hub team have been working on Ubuntu since the uvlhub repository is not prepared to support Windows, so the entire team decided to make a partition and do it on Ubuntu (the way to make the partition can be seen in the repository's [here](https://github.com/EGC-Serranito/serranito-hub?tab=readme-ov-file#serranito-hub)).
+All members of the Serranito-Hub team have been working on Ubuntu 22.04 since the uvlhub repository is not prepared to support Windows, so the entire team decided to make a partition and do it on Ubuntu (the way to make the partition can be seen in the repository's [here](https://github.com/EGC-Serranito/serranito-hub?tab=readme-ov-file#serranito-hub)).
+
+[Development Environment](#5-development-environment)
+or [Back to Index](#index)
+
+## 5.2 Database
+
+Only one database was used in the project:
+
+* **MariaDB**: is a robust, fast, and scalable database that offers all the advantages of MySQL with significant improvements in performance, security, and advanced features. Given its zero cost, ease of integration with common technologies like Flask and Django, and ability to handle growing web applications, it is an excellent choice for your project.
+
+[Development Environment](#5-development-environment)
+or [Back to Index](#index)
+
+## 5.3 Library
 
 
-
-
-
-[Back to Index](#index)
+[Development Environment](#5-development-environment)
+or [Back to Index](#index)
 
 # 6. Change Proposal Exercise
 
