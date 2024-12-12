@@ -35,11 +35,11 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
 |Statistics|
 |-|
-|Total meetings: 4|
-|Total face-to-face meetings: 2|
-|Total virtual meetings: 4|
-|Total time spent in face-to-face meetings: 1h 32min|
-|Total time spent in virtual meetings: 1h 22min|
+|Total meetings: 5|
+|Total face-to-face meetings: 3|
+|Total virtual meetings: 2|
+|Total time spent in face-to-face meetings: 2h 32min|
+|Total time spent in virtual meetings: 1h 42min|
 
 
 
@@ -48,12 +48,13 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 2. [Minutes 2024-02](#minutes-2024-02)  
 3. [Minutes 2024-03](#minutes-2024-03)  
 4. [Minutes 2024-04](#minutes-2024-04)  
+5. [Minutes 2024-05](#minutes-2024-05)  
 
 
 ## Minutes 2024-01
 
 ### Date 
-- **October 25, 2024 - 4:00 PM**  
+- **October 20, 2024 - 4:00 PM**  
 - **Mode:** Discord  
 
 
@@ -121,7 +122,7 @@ The following tools were approved for effective communication and documentation:
 ## Minutes 2024-02
 
 ### Date 
-- **October 23, 2024 - 1:00 PM**  
+- **October 23, 2024 - 19:00 PM**  
 - **Mode:** In-person  
 
 ### Participants 
@@ -142,72 +143,31 @@ The following tools were approved for effective communication and documentation:
 - Alejandro Pérez Santiago  
 
 
-### Meeting Objective 
+### Meeting Objective  
 
-The purpose of this meeting was to review the results of **Milestone 2**, identify branch implementation errors, reorganize tasks, and adjust the timeline for improved project planning.  
+The purpose of this meeting was to analyze the results of **Milestone 1** and plan the next steps to ensure continued progress in the project.  
 
+### Topics Discussed  
 
-### Topics Discussed 
+1. **Positive Feedback:**  
+   The tutor provided positive feedback on the completed milestone, and the Work Items (WIs) were formally approved.  
 
-1. **Branch Errors Review:**  
-   Identified an issue with the `main` branch and discussed corrective actions to fix and prevent recurrence.  
+2. **Work Item Clarification:**  
+   Specific details for each WI were discussed to ensure all team members have a clear understanding of their responsibilities, especially regarding integration tasks. This will promote alignment and comprehension across the team.  
 
-2. **Time Optimization:**  
-   Evaluated whether advancing deadlines could reduce delays during critical milestones.  
+3. **Next Steps Planning:**  
+   Defined actionable steps and timelines for the next phase, ensuring effective coordination among all members.  
 
-3. **Task Organization:**  
-   Reviewed pending tasks and redistributed them to maintain consistent progress toward objectives.  
+### Agreement  
 
-### Agreement
+| Agreement   | Description                                                                                  |  
+|-------------|----------------------------------------------------------------------------------------------|  
+| 2024-02-01  | Clarified the details and approach for each WI to ensure smooth integration and team understanding. |  
+| 2024-02-02  | Scheduled and defined next steps for the upcoming project phase, building on the positive feedback received. |  
 
-| Agreement | Description |
-| ------------- | ------------- |
-|2024-02-01| A strategy was defined to address identified branch errors  |
-|2024-02-02| Time management strategies were optimized to ensure milestones are met without delay   |
-
-[Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
+[Back to Minutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
 
 ## Minutes 2024-03
-
-### Date 
-- **November 1, 2024 - 11:00 AM**  
-- **Mode:** Discord  
-
-### Topics Discussed 
-
-1. **Branch Policy Validation:**  
-   Reviewed and confirmed the policies as outlined in the pre-established work policies document.  
-
-2. **Issue Naming Validation:**  
-   The proposed naming convention was confirmed as follows:
-	type-WI <WI_name>-feature <feature_name> close #XX
-	The `close` command will automatically close the relevant branch in the repository when included in commit messages.  
-
-3. **Merge Policy Confirmation:**  
-Adopted the **Ship / Show / Ask** merge strategy model.  
-
-4. **Incident Management:**  
-- Issues will now follow a standardized template for consistency. [Template Link](https://github.com/Angelgares/uvlhub/issues/12).  
-- A new template will be created to ensure proper use of labels and task tracking.  
-
-5. **Work Policies Document Update:**  
-Updated the policies document to reflect the latest changes discussed in the meeting.  
-
-6. **Script Reminder:**  
-Emphasized the continued use of `update_dependencies.sh` for managing dependencies.  
-
-
-### Agreement
-
-| Agreement | Description |
-| ------------- | ------------- |
-|2024-03-01| Policies were validated and adopted by all participants  |
-|2024-03-02| New incident management procedures were confirmed   |
-|2024-03-03| Reminders were shared about the importance of proper script usage for dependency management  |
-
-[Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
-
-## Minutes 2024-04  
 
 ### Date  
 - **October 27, 2024 - 1:00 PM**  
@@ -251,8 +211,129 @@ Adjusted priorities to ensure steady progress toward critical milestones and del
 
 | Agreement | Description |
 | ------------- | ------------- |
-|2024-04-01| Corrective strategies were established to address the identified system issues  |
-|2024-04-02| Priorities were adjusted to maintain steady progress toward key milestones |
+|2024-03-01| Corrective strategies were established to address the identified system issues  |
+|2024-03-02| Priorities were adjusted to maintain steady progress toward key milestones |
 
 [Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
 
+## Minutes 2024-04
+
+### Date 
+- **November 1, 2024 - 11:00 AM**  
+- **Mode:** Discord  
+
+#### Serranito-hub-1  
+- Marina Calero López  
+- Elena de los Santos Barrera  
+- Eduardo Robles Russo  
+- Isaac Solís Padilla  
+
+#### Serranito-hub-2  
+- Ángel García Escudero  
+- Andrés Francisco García Rivero  
+
+
+
+### Topics Discussed 
+1. **Validate Branch Policy:**  
+   The branch policy remains as written in the corresponding section of the Work Policies document.  
+
+2. **Validate Issue Naming Convention:**  
+   The issue naming convention remains as written in the corresponding section of the Work Policies document.  
+   - **Issue Naming Format:**  
+     `type-WI <WI_name>-feature <functionality> close #XX`  
+     Include "Close" in the commit messages to close a branch upon request.  
+
+3. **Validate Merge Policy:**  
+   Adopt the **Ship / Show / Ask** merge strategy model.  
+
+4. **Validate Incident Management:**  
+   - Review how an issue is created using a template: [Template Link](https://github.com/Angelgares/uvlhub/issues/12).  
+   - Add a template for regular issues:  
+     Keep the default template. Ensure proper completion of assignments, labels, etc.  
+
+5. **Fix the Work Policies Document:**  
+   Review and correct the Work Policies document as needed.  
+
+6. **Reminder: Update Dependencies Script:**  
+   Run the following commands:  
+   ```bash
+   git pull  
+   source venv/bin/activate  
+   ./update_dependencies.sh  
+
+7. **Assign the Implementation of Fakenodo:**
+
+    Assign 1-2 people to handle this task.
+    Create an API that provides empty positive responses to calls from uvlhub.
+
+8. **Conduct Survey for Fakenodo Assignment:**
+    Gather input and make assignments.
+
+
+### Agreement
+
+| Agreement  | Description |
+| --------------- | ----------- |
+| 2024-04-01 | Branch policy was validated and confirmed to remain as outlined in the Work Policies document. |
+| 2024-04-02 | Issue naming conventions and merge policies (**Ship / Show / Ask**) were validated and agreed upon. |
+| 2024-04-03 | Incident management procedures were reviewed, including the adoption of a standardized issue template. |
+| 2024-04-04 | Updates to the Work Policies document were discussed and approved. |
+| 2024-04-05 | Reminders were issued about the proper use of `update_dependencies.sh` for dependency management. |
+| 2024-04-06 | Fakenodo implementation was assigned, including the creation of an API for uvlhub. |
+| 2024-04-07 | A survey was conducted to finalize assignments for the Fakenodo implementation task. |
+
+[Back to Minutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
+
+
+## Minutes 2024-05
+
+### Date  
+- **November 13, 2024 - 12:10 PM**  
+- **Mode:** In-person  
+
+### Participants  
+
+#### Serranito-hub-1  
+- Marina Calero López  
+- Elena de los Santos Barrera  
+- Daniel Galván Cancio  
+- Lucas Manuel Herencia Solís  
+- Eduardo Robles Russo  
+- Isaac Solís Padilla  
+
+#### Serranito-hub-2  
+- Juan García Carballo  
+- Ángel García Escudero  
+- Andrés Francisco García Rivero  
+- Jorge Muñoz Rodríguez  
+- Alejandro Pérez Santiago  
+
+### Meeting Objective  
+
+The purpose of this meeting was to address the feedback received from the tutor after milestone 2, discuss the points raised, and align on the necessary actions to correct and improve the project.  
+
+### Topics Discussed  
+
+1. **Review of Feedback from Tutor:**  
+After completing milestone 2, the team met in person to go over the tutor’s feedback point by point. The feedback included several key aspects that required attention.  
+
+2. **Restriction on Project Modifications:**  
+The tutor reminded us that once the registration form for milestone is completed, no modifications can be made to the project. This point was emphasized to ensure all future work aligns with the established scope.  
+
+3. **Test Data in the Deployment Environment:**  
+It was pointed out that we need to upload test data into the deployment environment. This will allow us to verify that the system functions as expected and ensure the proper integration of all components in the live environment.  
+
+4. **Issue Template for Work Items (WI):**  
+The tutor clarified that Work Items are included when talking about issue management. We were asked to create a specific template for issues related to WIs. While we previously had a "Bug Report" template, we agreed to create a new template that fits the tutor’s request for WI-related issues.  
+
+### Agreement  
+
+| Agreement | Description |
+| --------------- | ----------- |
+| 2024-05-01 | The team met in person to review feedback from the tutor after milestone 2. Corrective actions were discussed and agreed upon. |
+| 2024-05-02 | It was confirmed that no project modifications can be made after milestone 1 registration. |
+| 2024-05-03 | Test data will be added to the deployment environment for proper system validation. |
+| 2024-05-04 | A new template for Work Item (WI) issues will be created as per the tutor’s feedback, in addition to the existing Bug Report template. |
+
+[Back to Minutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
