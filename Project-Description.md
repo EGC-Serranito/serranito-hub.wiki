@@ -261,6 +261,8 @@ For the development environment we will discuss the following points:
 2. [Database](#52-database)
 3. [Tools](#53-tools)
 4. [Tests](#54-tests)
+5. [Environment Installation](#55-environment-installation)
+
 
 ## 5.1 Environments
 
@@ -361,6 +363,18 @@ Finally, we have automated the unit tests so that they are executed in the workf
 [Development Environment](#5-development-environment)
 or [Back to Index](#index)
 
+## 5.5 Environment Installation
+To install the project manually, follow these steps:
+
+First you must clone the repository and access its directory:
+
+`git@github.com:EGC-Serranito/serranito-hub.git`
+`cd serranito-hub`
+
+After this, you will need to follow the instructions on the uvlhub installation manual page which you can find [here](https://docs.uvlhub.io/installation/manual_installation)
+
+[Development Environment](#5-development-environment)
+or [Back to Index](#index)
 
 # 6. Change Proposal Exercise
 
