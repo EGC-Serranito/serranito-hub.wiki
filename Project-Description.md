@@ -259,11 +259,8 @@ For the development environment we will discuss the following points:
 
 1. [Environment](#51-environments)
 2. [Database](#52-database)
-3. [Library](#53-library)
-pytest, selenium, 
-4. [Tools](#54-tools)
-vanguard, zenodo, flask
-5. [Tests](#55-tests)
+3. [Tools](#53-tools)
+4. [Tests](#54-tests)
 
 ## 5.1 Environments
 
@@ -304,8 +301,27 @@ Only one database was used in the project:
 [Development Environment](#5-development-environment)
 or [Back to Index](#index)
 
-## 5.3 Library
+## 5.3 Tools
 
+Let's define the different tools that have been used to carry out the project
+
+### Selenium
+
+Selenium is a software testing automation tool that is primarily used for testing web applications. It allows you to interact with a browser programmatically, simulating real-life user actions such as clicking buttons, filling out forms, or browsing web pages. Selenium is especially useful for performing user interface (UI) testing and ensuring that a web application works correctly across different browsers and environments.
+
+### Flask
+
+Flask is a lightweight and minimalist web framework for developing web applications in Python. It is known for its simplicity and flexibility, making it a popular choice for developers looking to build web applications quickly, without the complexity of other larger, heavier frameworks.
+
+### Zenodo
+
+Zenodo is a data storage and distribution platform for scientific publications, which allows researchers and scientists to share, archive and access research data, academic publications, technical reports and other types of scholarly materials. Zenodo is designed to facilitate data sharing and improve the visibility of research on a global level. It is an open and free initiative, supported by CERN (European Organization for Nuclear Research), and has become one of the most popular platforms for storing open access research resources.
+
+### Vanguart
+
+Vagrant is a virtualization and development environment management tool that enables developers to easily and efficiently create and manage virtual machines (VMs). Vagrant was designed to simplify the creation and maintenance of consistent development environments, ensuring that the local development environment is similar to the production environment, facilitating team collaboration and dependency management.
+
+### Docker
 
 [Development Environment](#5-development-environment)
 or [Back to Index](#index)
