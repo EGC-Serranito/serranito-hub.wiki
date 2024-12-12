@@ -54,48 +54,20 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 # 3. System Description
 
-[Back to Index](#index)
+## 3.1 Methodology
+The project is developed under an agile methodology that encourages adaptability, continuous collaboration, and progressive delivery of functionalities. This approach ensures that objectives are met within the established deadlines, maintaining both quality and alignment with user needs. Work is organized in iterations structured in milestones (M1, M2, M3), each with clearly defined specific and functional goals. Functionalities are divided into manageable tasks called Work Items (WI), which are assigned to team members.
 
-## 3.1 Features
-
-
-
-[Back to Index](#index)
-
-## 3.2 System Architecture
-
-
-
+To manage these tasks, GitHub Projects is used as a central tool. Work Items are visually organized in columns such as No Status, Ready, In Progress, In Review, and Done. This system not only allows for prioritizing activities, but also facilitates the quick detection of blockages and encourages open communication about the progress of work among team members.
 
 [Back to Index](#index)
 
-## 3.3 Relationship with Subsystems
+## 3.2 Team Policies
+1. [Issues Policy](#321-issues-policy)
+2. [Branching Policy](#322-branching-policy)
+3. [Commit Policy](#323-commit-policy)
+4. [Pull Request Policy](#324-pull-request-policy)
 
-
-[Back to Index](#index)
-
-## 3.4 Changes Made
-
-
-[Back to Index](#index)
-
-# 4. Overview of the Development Process 
-(1.500 palabras aproximadamente)
-
-[Back to Index](#index)
-
-## 4.1 Methodology
-
-
-[Back to Index](#index)
-
-## 4.2 Team Policies
-1. [Issues Policy](#421-issues-policy)
-2. [Branching Policy](#422-branching-policy)
-3. [Commit Policy](#423-commit-policy)
-4. [Pull Request Policy](#424-pull-request-policy)
-
-## 4.2.1 Issues Policy
+## 3.2.1 Issues Policy
 
 **Format**:  
 `WI <work_item_name>-feature <functionality>`
@@ -143,10 +115,10 @@ A detailed template has been designed at the .github/ISSUE_TEMPLATE/bug-report.y
 
 **Note**: All commit messages must be written in **English**.
 
-[Back Team Police](#42-team-policies)
+[Back Team Police](#32-team-policies)
 or [Back to Index](#index)
 
-## 4.2.2 Branching Policy
+## 3.2.2 Branching Policy
 
 The repository follows a structured branching model to streamline development and integration.
 
@@ -177,10 +149,10 @@ Feature branches are created for specific tasks or features. They follow this na
 - Long-lived branches must be frequently updated with the latest changes from `develop`.
 - Branches should be **closed** upon successful merge.
 
-[Back Team Police](#42-team-policies)
+[Back Team Police](#32-team-policies)
 or [Back to Index](#index)
 
-## 4.2.3 Commit Policy
+## 3.2.3 Commit Policy
 
 Commits are structured to maintain clarity and traceability.
 
@@ -206,10 +178,10 @@ Commits are structured to maintain clarity and traceability.
 - `[feat]: Improve view dataset GUI`
 - `[fix]: Resolve bug in create dataset`
 
-[Back Team Police](#42-team-policies)
+[Back Team Police](#32-team-policies)
 or [Back to Index](#index)
 
-## 4.2.4 Pull Request Policy
+## 3.2.4 Pull Request Policy
 
 Pull requests (PRs) are essential for integrating changes into the main branches.
 
@@ -236,11 +208,91 @@ To link and automatically close issues, include the following in the PR descript
 
 Following these guidelines will ensure a smooth and efficient development process. If you have any questions, refer to the project lead or team documentation.
 
-[Back Team Police](#42-team-policies)
+[Back Team Police](#32-team-policies)
 or [Back to Index](#index)
 
+## 3.3 Relationship with Subsystems
+
+The Serranito-hub project does not operate in isolation, but interacts with several external and internal subsystems that complement its functionalities. These subsystems include:
+
+ - **GitHub Actions**: Automates testing, deployments, and continuous integration (CI/CD). Workflows configured in GitHub Actions allow each code change to go through a thorough validation process before being integrated into the main branch.
+
+ - **Codacy**: This tool performs static analysis of the code to ensure that it meets quality standards. It helps identify potential errors and improve code readability and maintainability.
+
+ - **Vagrant**: Used to maintain a homogeneous development environment between all developers. This reduces compatibility issues and ensures that new features are developed under optimal conditions.
+
+ - **Fakenodo API**: Provides simulated data to facilitate testing and experimentation. The generated datasets allow users to practice analysis and testing without relying on real data, ensuring flexibility.
+
+ - **CronJob**: Is a scheduled task that runs automatically on a Unix or Unix-based system, using the cron service. This service allows users or system administrators to automate repetitive tasks at specified intervals, such as running scripts, performing backups, sending emails, or cleaning up temporary files.
+
+ - **Render**: Is the tool that has been used to deploy the system during its production.
+
+
+[Back to Index](#index)
+
+## 3.4 Changes made
+
+We are going to look in great detail at the Work item of each team member as these have been the notable changes in the project:
+
+* **View User Profile**:
+* **Tag Cloud**:
+* **Rate Datasets**:
+* **Upload, analyse and repair UVL**:
+* **Improve UI**:
+* **New testcases**:
+* **UVL editor**:
+* **Download all dataset**:
+* **Fakenodo**:
+* **Sign up validation**:
+* **Bot integration**:
+* **Dashboard**:
+
+# 4. Overview of the Development Process 
+
+
+[Back to Index](#index)
+
+
 # 5. Development Environment
- (800 palabras aproximadamente)
+
+For the development environment we will discuss the following points:
+
+1. [Environment](#51-environments)
+2. [Database](#52-database)
+3. [Framework](#53-framework)
+4. [Deployment](#54-deployment)
+5. [Tests](#55-tests)
+
+## 5.1 Environments
+
+### IDE: Visual Studio Code
+**Visual Studio Code (VS Code)** is the primary integrated development environment (IDE) used in the project. This IDE was chosen for its versatile extensions, performance, and ability to integrate with modern development tools.
+
+The following extensions are required for the project to work properly:
+
+* **Python**: For advanced development support in Python, since it is the language in which the project is programmed.
+
+* **Python Debbuger**: This extension helps us to debug programs written in Python efficiently. Its main purpose is to help you identify and fix errors or problems in your code by allowing you to inspect its execution step by step.
+
+* **Python Indent**: This extension helps us to manage and improve the behavior of automatic indentation in Python files. Since Python strictly relies on indentation to define code blocks, a tool that manages this efficiently can save time and reduce errors.
+
+* **Docker**: This extension is used to integrate Docker functionalities directly into the development environment. Docker is a platform for creating, deploying, and managing applications inside containers, and this extension makes it easy to work with containers and related resources without leaving VS Code.
+
+* **Flake8**: This extension is used to perform static code analysis on Python projects. It combines the functionalities of tools such as PyFlakes, pycodestyle, and optionally McCabe to identify syntax errors, style issues, and complexity metrics in code.
+
+Some of the extensions that help but are not essential are:
+
+* **Pylance**: This extension is an advanced tool for Python development that significantly improves the editor experience by providing static code analysis and advanced auto-completion features. It is an add-on to the native Python support in VS Code and uses the Pyright Python analysis engine.
+
+* **Black Formatter**: This extension is used to simplify and standardize file editing by removing or adjusting blank lines in your code or text. Although it is a simple tool, it is useful for maintaining clean and consistent formatting in project files.
+
+###Operating System
+
+All members of the Serranito-Hub team have been working on Ubuntu since the uvlhub repository is not prepared to support Windows, so the entire team decided to make a partition and do it on Ubuntu (the way to make the partition can be seen in the repository's [here](https://github.com/EGC-Serranito/serranito-hub?tab=readme-ov-file#serranito-hub)).
+
+
+
+
 
 [Back to Index](#index)
 
