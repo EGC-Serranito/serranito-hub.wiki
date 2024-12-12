@@ -285,6 +285,16 @@ Some of the extensions that help but are not essential are:
 
 * **Black Formatter**: This extension is used to simplify and standardize file editing by removing or adjusting blank lines in your code or text. Although it is a simple tool, it is useful for maintaining clean and consistent formatting in project files.
 
+These are some extensions that are essential but highly recommended:
+
+* **PEP8**: This extension is used to help developers follow the style guidelines set out in PEP 8, which is the official style guide for writing Python code. This extension makes code more readable, consistent, and maintainable by aligning with Python best practices.
+
+* **GitHub Actions**: This extension is used to integrate and manage GitHub Actions workflows directly from the editor. GitHub Actions is a continuous integration (CI) and continuous delivery (CD) platform that allows you to automate tasks such as building, testing, deployment, and other actions related to software development.
+
+* **Copilot**: This extension is an AI-powered assistance tool that helps developers write code faster. It uses OpenAI Codex, a language model trained on millions of lines of code, to offer real-time code suggestions directly in the editor.
+
+* **GitLens**: This extension is a powerful tool to improve the experience of using Git in the editor. GitLens provides advanced features for working with Git repositories, making it easier to navigate, understand, and manage the history of changes in your code.
+
 ### Operating System
 
 All members of the Serranito-Hub team have been working on Ubuntu 22.04 since the uvlhub repository is not prepared to support Windows, so the entire team decided to make a partition and do it on Ubuntu (the way to make the partition can be seen in the repository's [here](https://github.com/EGC-Serranito/serranito-hub?tab=readme-ov-file#serranito-hub)).
@@ -323,8 +333,17 @@ Vagrant is a virtualization and development environment management tool that ena
 
 ### Docker
 
+Docker is a containerization platform that enables developers to efficiently and consistently package, distribute, and run applications in any environment. Containerization refers to the technique of bundling an application and all of its dependencies (such as necessary libraries, configurations, and tools) into an isolated container, which can run reliably on any machine that supports Docker.
+
 [Development Environment](#5-development-environment)
 or [Back to Index](#index)
+
+## 5.4 Tests
+
+
+[Development Environment](#5-development-environment)
+or [Back to Index](#index)
+
 
 # 6. Change Proposal Exercise
 
