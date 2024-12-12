@@ -249,19 +249,28 @@ The Serranito-hub project does not operate in isolation, but interacts with seve
 
 We are going to look in great detail at the Work item of each team member as these have been the notable changes in the project:
 
-* **View User Profile**:
-* **Tag Cloud**:
-* **Rate Datasets**:
+* **View User Profile**: This feature allows users to view their profile, which includes essential information such as their name, surname, affiliation, Orcid, email, and the number of datasets they have uploaded. Below the profile information, users can see a list of the datasets they have uploaded, with the title and publication type of each one. Additionally, pagination is available to easily navigate through the datasets, making it easier to explore all the datasets the user has contributed.
+
+* **Tag Cloud**: This feature allows users to explore UVL models through a tag cloud, where the tags represent labels associated with datasets. In a tag cloud, the most frequently used tags appear larger, making it easier to identify the most relevant labels. Users can filter and search in real-time, view descriptions of the feature models associated with each dataset, and download them in various formats such as UVL, Glencoe, Slot, and Dimacs. This provides an interactive way to explore and analyze the feature models linked to different datasets.
+* **Rate Datasets**: This feature allows users to rate each dataset with a score from 0 to 5 stars. When exploring datasets, visual star indicators are displayed, with the number of filled stars corresponding to the dataset’s rating. This provides users with a quick and intuitive way to assess the quality or relevance of datasets based on the community’s ratings.
 * **Upload, analyse and repair UVL**:
 * **Improve UI**:
 * **New testcases**:
 * **UVL editor**:
-* **Download all dataset**:
-* **Fakenodo**:
-* **Sign up validation**:
-* **Bot integration**:
-* **Dashboard**:
+* **Download all dataset**: This feature allows users to download all the datasets stored in UVLHub in a compressed zip file. To do so, users can click the button provided to download the datasets in one go. Additionally, there are options to download datasets based on specific criteria. Users can filter datasets by a date range by selecting a start and end date, allowing them to download datasets created within that time period. Alternatively, users can download datasets created by a specific user by entering the user's email address. This functionality makes it easy for users to download datasets according to their needs.
+* **Fakenodo**: It is an API integration that enables quick searches in simulated databases. This functionality is useful for both testing and demonstration purposes, providing a secure environment for experimentation without compromising real data. By integrating with the Fakenodo API, it ensures consistent and representative search results, allowing for testing with data volumes that mimic real-world scenarios.
+* **Sign up validation**: This feature allows users to register securely by verifying their identity through email validation. The registration interface includes required fields for entering the name, surname, email, and password. The system validates the provided email address to ensure it is valid and correctly associated with the user. Once the registration is complete, a verification email will be sent to the user to confirm their identity before they can fully access the platform. This ensures that the registration process is secure and only verified users can access the application.
+* **Bot integration**: This feature allows users to integrate their bot with different platforms like Discord and Telegram for notifications and updates based on selected frequencies. Users can choose to receive notifications either in real-time or on a daily basis at 9 AM. In Discord, the bot requires the channel ID, while in Telegram, the bot needs the chat ID, which can be obtained using a bot that provides this information. Users can configure up to 5 different bots with distinct settings, with a limit of 3 features per bot and a maximum of 3 chat channels per bot.
 
+  The bot can interact with several features:
+
+   - Flatmapping: The bot sends a message based on the flatmapping model, validating and checking the request.
+   - Hub Stats: Users can access statistics related to UVLHub.
+   - Fakenodo: The bot checks if the connection to Fakenodo is active or not.
+   - Dataset: The bot fetches and provides detailed information about the user's datasets. The message includes dataset titles, descriptions, publication types, DOIs, and downloadable files in UVL format. Each dataset will be accompanied by a detailed list of features and constraints, with download links for each file.
+   - Auth: The bot retrieves information about the person who has configured it, ensuring clarity on which user is managing and interacting with the bot.
+
+* **Dashboard**: This feature allows users to explore various dashboards in UVLHub by selecting different options. Users can view graphs by author, which includes analyzing datasets and visualizations by author. Additionally, they can explore file size distribution by dataset and track the evolution of visualizations, with the option to filter the data by day, month, or year. The dashboard also provides graphs showing the distribution of datasets based on their publication type and insights into the number of downloads for each dataset. These features offer an interactive and comprehensive way to analyze the data and understand the usage patterns within UVLHub.
 # 4. Overview of the Development Process 
 
 
