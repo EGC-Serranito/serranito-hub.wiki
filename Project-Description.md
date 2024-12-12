@@ -18,6 +18,7 @@ Grupo 1
 5.   [Development Environment](#5-development-environment)
 6.   [Change Proposal Exercise](#6-change-proposal-exercise)
 7.   [Conclusions and Future Work](#7-conclusions-and-future-work)
+8.   [AI Usage Declaration](#8-ai-usage-declaration)
 
 # 1. Project Indicators
 
@@ -396,5 +397,23 @@ or [Back to Index](#index)
 [Back to Index](#index)
 
 # 7. Conclusions and Future Work
+
+
+# 8. AI Usage Declaration
+
+In this project, AI has been used as a tool to assist and enhance various processes, rather than replacing human knowledge and expertise. The application of AI has been carefully supervised, with changes and adjustments made to ensure its proper functioning. Below is a list of files and tasks where AI has been utilized:
+
+- **Auto-merge-ask-pr.yml**: 50% AI used for generating patterns.
+- **Auto-merge-show-pr.yml**: 50% AI used for generating patterns.
+- **Label-issue.yml**: 40% AI used for generating patterns.
+- **SECURITY.md**: 90% AI used for content generation.
+- **CONTRIBUTING.md**: 70% AI used for content generation.
+- AI has been used in the creation, improvement, and correction of tests, always with human supervision and with adjustments made where necessary.
+- AI has been used for CSS improvements.
+- AI has been employed to refactor large functions, breaking them down into smaller, more manageable components.
+- AI has also been used to assist in converting written content into Markdown format.
+
+These actions demonstrate how AI has been applied to optimize and streamline various aspects of the project, always with human oversight to maintain quality and accuracy.
+
 
 [Back to Index](#index)
