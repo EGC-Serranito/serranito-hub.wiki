@@ -48,7 +48,21 @@ The table contains information about each project member and the total as follow
 [Back to Index](#index)
 
 # 2. Executive Summary 
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: (Rellenar) (800 palabras aproximadamente)
+The Serranito-Hub project is developed using an agile methodology, which favors adaptability, continuous collaboration, and the progressive delivery of functionalities. This methodology allows the objectives to be met within the established deadlines, maintaining the quality of the project and aligning it with the user's needs. The work is organized in iterations structured in milestones (M1, M2, M3), each with clearly defined functional goals. The functionalities are divided into manageable tasks called Work Items (WI), which are assigned to the team members. To manage these tasks, GitHub Projects is used as a central tool, organizing the Work Items visually in columns such as No Status, Ready, In Progress, In Review, and Done. This not only allows activities to be prioritized, but also facilitates the quick detection of blockages and encourages open communication about progress between team members.
+
+The project follows a series of structured policies to ensure an organized and efficient development process. The **Issues Policy** establishes that each task must be assigned to one or more team members and must include labels indicating the degree of difficulty, importance for merging changes, and task priority. In addition, detailed templates are used to report incidents and changes, which helps to gather essential information for problem resolution. As for the **Branching Policy**, a structured model is followed with main branches such as `main` for production releases and `develop` for continuous integration and testing. Feature branches follow a specific naming convention to ensure clarity and facilitate collaborative work. The **Commits Policy** structures commit messages into types such as `feat` for new features, `fix` for corrections, and other types that help maintain code traceability and clarity. Finally, the **Pull Requests Policy** defines three types of PRs (`ship`, `show`, `ask`), which vary according to the complexity of the task and require reviews by the team before integration into the main branches.
+
+The Serranito-Hub project interacts with several internal and external subsystems that complement its functionalities. **GitHub Actions** automates testing, deployment, and continuous integration, ensuring that every code change goes through a validation process before being integrated into the main branch. **Codacy** is used to perform static analysis of the code and ensure it meets quality standards. **Vagrant** maintains a homogeneous development environment between team members, avoiding compatibility issues. The **Fakenodo API** provides mock data to facilitate testing and experiments without relying on real data. **CronJob** allows you to automate repetitive tasks at scheduled intervals, and **Render** is used to deploy the system into production.
+
+Within the project, several significant changes have been made including improved user profile visualization, the implementation of a "Tag Cloud", a dataset rating system, and the loading, analysis, and repair of UVL (User Verification Layer). In addition, work has been done on improving the user interface, creating new test cases, and integrating bots and a dashboard. These changes represent the ongoing evolution of the project to adapt to user needs and improve its functionality.
+
+The development environment is based on **Visual Studio Code (VS Code)** as the main IDE, due to its flexibility and ability to integrate with modern tools. The team uses various extensions, such as **Python**, **Flake8** for static analysis of the code, and **Docker** to manage containers. In addition, **Ubuntu 22.04** is used as the operating system, since the repository is not compatible with Windows, which led the entire team to opt for this Linux-based system.
+
+The project uses **MariaDB** as the main database due to its robustness, speed, and scalability, and its ease of integration with technologies such as Flask. In addition, various key tools are used in development, such as **Selenium** for user interface test automation, **Flask** as a web framework for creating lightweight applications, **Zenodo** for storing and distributing research data, and **Vagrant** and **Docker** to ensure consistent and optimized development environments.
+
+To ensure software quality, the project implements various testing strategies, such as unit testing, integration testing, interface testing with Selenium, and load testing using tools such as Locust. These tests are automated within workflows on GitHub, so that they are automatically executed when a commit is made to the `develop` and `main` branches, ensuring that the software is robust and reliable.
+
+Finally, to install the project manually, developers must clone the repository from GitHub and follow the detailed instructions on the repository installation page to set up the development environment correctly. This ensures that all team members work in a homogeneous environment, facilitating collaboration and joint development.
 
 [Back to Index](#index)
 
@@ -369,6 +383,7 @@ To install the project manually, follow these steps:
 First you must clone the repository and access its directory:
 
 `git@github.com:EGC-Serranito/serranito-hub.git`
+
 `cd serranito-hub`
 
 After this, you will need to follow the instructions on the uvlhub installation manual page which you can find [here](https://docs.uvlhub.io/installation/manual_installation)
