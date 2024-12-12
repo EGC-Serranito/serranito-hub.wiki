@@ -295,13 +295,13 @@ The following extensions are required for the project to work properly:
 
 * **Flake8**: This extension is used to perform static code analysis on Python projects. It combines the functionalities of tools such as PyFlakes, pycodestyle, and optionally McCabe to identify syntax errors, style issues, and complexity metrics in code.
 
-Some of the extensions that help but aren't essential are:
+Some of the extensions that help but are not essential are:
 
 * **Pylance**: This extension is an advanced tool for Python development that significantly improves the editor experience by providing static code analysis and advanced auto-completion features. It is an add-on to the native Python support in VS Code and uses the Pyright Python analysis engine.
 
 * **Black Formatter**: This extension is used to simplify and standardize file editing by removing or adjusting blank lines in your code or text. Although it is a simple tool, it is useful for maintaining clean and consistent formatting in project files.
 
-These are some extensions that are essential but highly recommended:
+These are some extensions that are not essential but highly recommended:
 
 * **PEP8**: This extension is used to help developers follow the style guidelines set out in PEP 8, which is the official style guide for writing Python code. This extension makes code more readable, consistent, and maintainable by aligning with Python best practices.
 
