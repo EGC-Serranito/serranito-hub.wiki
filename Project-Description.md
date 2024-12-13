@@ -290,7 +290,8 @@ When exploring the datasets, the name of the user who uploaded them is displayed
    This comprehensive approach ensures that datasets are properly validated and that any issues are efficiently identified and resolved, improving the overall reliability of UVL models.
 
 
-* **New testcases**:
+* **New testcases**: This feature aims to increase test coverage by improving Rosemary's testing scripts. Additionally, it seeks to include Selenium tests within the workflows to ensure that all functionalities are automatically tested in a controlled environment, improving the reliability and quality of the software.
+
 
 * **UVL editor**: This feature provides a graphical and interactive way to edit UVL models. By clicking the "Edit" button, users can modify the content of UVL models directly through a visual interface. Once the edits are complete, users can choose to download the updated file or, if they wish to maintain a version history, they can click the "Save" button to create a new version of the file. This action generates a new dataset, and the user will be redirected to a graphical interface specifically designed to facilitate the creation and editing of UVL models. This tool not only enhances the editing experience but also ensures efficient version control of the models.
 
