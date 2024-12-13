@@ -32,7 +32,7 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
   | [Pérez Santiago, Alejandro](https://github.com/alepez12)   |  
 
 
-## Index
+# Index
 1. [Introduction](#1-introduction)  
 2. [General Agreements](#2-general-agreements)  
 3. [Performance Indicators](#3-performance-indicators)  
@@ -113,8 +113,6 @@ The following criteria will be used to evaluate individual and team performance:
 - Accumulation of three mild reprimands.
 - Two serious reprimands (e.g., disrespect, repeated failure to meet responsibilities).
 - Unanimous agreement of the team after mediation by the project coordinator.
-
-
 
 [Back to Index](#index)
 
