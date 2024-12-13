@@ -1,12 +1,46 @@
-# Founding Act
-## Content
+## Welcome to the Serranito‐hub Wiki!
+
+<br>
+<div align=center>
+<img src="https://github.com/EGC-Serranito/serranito-hub/blob/develop/app/static/img/logos/logo-dark.svg" alt="image" width="600"/>
+
+Evolución y Gestión de la Configuración
+
+Group 1
+
+2024/25
+</div>
+
+
+# Members
+
+This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
+
+| Members Serranito-hub-1 |
+|------|
+| [Calero López, Marina](https://github.com/marcallop7) |
+| [De los Santos Barrera, Elena](https://github.com/eledebar) | 
+| [Galván Cancio, Daniel](https://github.com/Dangalcan) (coordinator) | 
+| [Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 
+| [Robles Russo, Eduardo](https://github.com/edurobrus) | 
+| [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 
+
+|Members Serranito-hub-2|   
+|------|
+| [García Carballo, Juan](https://github.com/JuaniniGC)  | 
+  | [García Escudero, Ángel](https://github.com/Angelgares) (coordinator)     | 
+  | [García Rivero, Andrés Francisco](https://github.com/andgarriv) | 
+  | [Muñoz Rodríguez, Jorge](https://github.com/jormunrod)   | 
+  | [Pérez Santiago, Alejandro](https://github.com/alepez12)   |  
+
+
+## Index
 1. [Introduction](#1-introduction)  
 2. [General Agreements](#2-general-agreements)  
 3. [Performance Indicators](#3-performance-indicators)  
 4. [Sanctions for Non-compliance](#4-sanctions-for-non-compliance)  
 5. [Conditions for Expulsion of a Member](#5-conditions-for-expulsion-of-a-member)  
 
----
 
 ## 1. Introduction
 This document aims to establish the norms, agreements, and procedures that will govern the functioning of the work team during the project's development. This document has been drafted and approved in a consensual manner by all team members and will serve as the foundation to ensure a collaborative, respectful, and efficient environment.
@@ -15,7 +49,7 @@ It outlines the responsibilities of each member, the criteria for evaluating per
 
 The mutual commitment to comply with the principles set out in this document aims to ensure the project's success and the achievement of common goals.
 
----
+[Back to Index](#index)
 
 ## 2. General Agreements
 
@@ -37,7 +71,9 @@ The mutual commitment to comply with the principles set out in this document aim
 6. **Collaboration and Respect**  
    Each member is expected to collaborate respectfully with others, maintaining a positive and constructive attitude at all times.
 
----
+
+
+[Back to Index](#index)
 
 ## 3. Performance Indicators
 The following criteria will be used to evaluate individual and team performance:
@@ -48,7 +84,9 @@ The following criteria will be used to evaluate individual and team performance:
 - Contribution to the common goal
 - Satisfaction of the coordinator/instructor
 
----
+
+
+[Back to Index](#index)
 
 ## 4. Sanctions for Non-compliance
 
@@ -67,7 +105,10 @@ The following criteria will be used to evaluate individual and team performance:
 5. **Serious Conflicts**  
    Irresolvable internal conflicts, such as disrespectful behavior or repeated issues, will be taken to the project coordinator for mediation. If the behavior continues, it will result in a serious sanction.
 
----
+
+
+[Back to Index](#index)
+
 
 ## 5. Conditions for Expulsion of a Member
 
@@ -77,9 +118,6 @@ The following criteria will be used to evaluate individual and team performance:
 
 
 
-# Links of interest
+[Back to Index](#index)
 
-* [Deployed system](https://serranito-hub.onrender.com/)
-* [Code repository](https://github.com/EGC-Serranito/serranito-hub)
-* [System docker image](https://hub.docker.com/repository/docker/megamagolas/serranito-hub/general)
 
