@@ -35,26 +35,6 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
 
 
-
-## Serranito-hub-1
-- Marina Calero López
-- Elena de los Santos Barrera
-- Daniel Galván Cancio
-- Lucas Manuel Herencia Solís
-- Eduardo Robles Russo
-- Isaac Solís Padilla
-
-## Serranito-hub-2
-- Juan García Carballo
-- Ángel García Escudero
-- Andrés Francisco García Rivero
-- Jorge Muñoz Rodríguez
-- Alejandro Pérez Santiago
-
-
-
-
-
 # Links of interest
 
 * [Deployed system](https://serranito-hub.onrender.com/)
