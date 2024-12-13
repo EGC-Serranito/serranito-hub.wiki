@@ -305,13 +305,16 @@ When exploring the datasets, the name of the user who uploaded them is displayed
 
   The bot can interact with several features:
 
-   - Flatmapping: The bot sends a message based on the flatmapping model, validating and checking the request.
-   - Hub Stats: Users can access statistics related to UVLHub.
-   - Fakenodo: The bot checks if the connection to Fakenodo is active or not.
-   - Dataset: The bot fetches and provides detailed information about the user's datasets. The message includes dataset titles, descriptions, publication types, DOIs, and downloadable files in UVL format. Each dataset will be accompanied by a detailed list of features and constraints, with download links for each file.
-   - Auth: The bot retrieves information about the person who has configured it, ensuring clarity on which user is managing and interacting with the bot.
+   - **Flatmapping**: The bot sends a message based on the flatmapping model, validating and checking the request.
+   - **Hub Stats**: Users can access statistics related to UVLHub.
+   - **Fakenodo**: The bot checks if the connection to Fakenodo is active or not.
+   - **Dataset**: The bot fetches and provides detailed information about the user's datasets. The message includes dataset titles, descriptions, publication types, DOIs, and downloadable files in UVL format. Each dataset will be accompanied by a detailed list of features and constraints, with download links for each file.
+   - **Auth**: The bot retrieves information about the person who has configured it, ensuring clarity on which user is managing and interacting with the bot.
 
 * **Dashboard**: This feature allows users to explore various dashboards in UVLHub by selecting different options. Users can view graphs by author, which includes analyzing datasets and visualizations by author. Additionally, they can explore file size distribution by dataset and track the evolution of visualizations, with the option to filter the data by day, month, or year. The dashboard also provides graphs showing the distribution of datasets based on their publication type and insights into the number of downloads for each dataset. These features offer an interactive and comprehensive way to analyze the data and understand the usage patterns within UVLHub.
+
+[Back to Index](#index)
+
 # 4. Overview of the Development Process 
 
 
@@ -444,14 +447,13 @@ or [Back to Index](#index)
 
 # 6. Change Proposal Exercise
 
-
 The proposed change is as follows:  
 
 *As a user, I want to be able to add datasets to a "Favorites" list so that I can quickly access the datasets I use most frequently without having to search for them every time.*
 
 To implement it, follow these steps:
 
-### 1. Creating an Issue in Kanban
+### 6.1 Creating an Issue in Kanban
 
 #### Accessing the Kanban Board:
 
