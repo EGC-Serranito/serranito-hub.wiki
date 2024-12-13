@@ -135,4 +135,5 @@ The following criteria will be used to evaluate individual and team performance:
 
 * [Deployed system](https://serranito-hub.onrender.com/)
 * [Code repository](https://github.com/EGC-Serranito/serranito-hub)
+* [System docker image] (https://hub.docker.com/repository/docker/megamagolas/serranito-hub/general)
 
