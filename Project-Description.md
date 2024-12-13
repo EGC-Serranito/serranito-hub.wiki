@@ -290,7 +290,7 @@ When exploring the datasets, the name of the user who uploaded them is displayed
    This comprehensive approach ensures that datasets are properly validated and that any issues are efficiently identified and resolved, improving the overall reliability of UVL models.
 
 
-* **New testcases**: New test cases have been added to the project with the aim of increasing test coverage by improving Rosemary's testing scripts. This includes the creation of a script to insert data into an external database, another to run the application, and a third for the coverage report, which runs all the tests and displays and updates the coverage report. In addition, unit and integration tests have been performed, especially on the dataset, webhook, and Zenodo modules, and a bug has been fixed in the authentication (auth) module. Locust tests have also been added to the user profile (profile), along with Selenium tests to ensure the proper functioning of features in a controlled environment.
+* **New testcases**: This feature aims to increase test coverage by improving Rosemary's testing scripts. Additionally, it seeks to include Selenium tests within the workflows to ensure that all functionalities are automatically tested in a controlled environment, improving the reliability and quality of the software.
 
 
 * **UVL editor**: This feature provides a graphical and interactive way to edit UVL models. By clicking the "Edit" button, users can modify the content of UVL models directly through a visual interface. Once the edits are complete, users can choose to download the updated file or, if they wish to maintain a version history, they can click the "Save" button to create a new version of the file. This action generates a new dataset, and the user will be redirected to a graphical interface specifically designed to facilitate the creation and editing of UVL models. This tool not only enhances the editing experience but also ensures efficient version control of the models.
@@ -453,7 +453,15 @@ The proposed change is as follows:
 
 To implement it, follow these steps:
 
-### 6.1 Creating an Issue in Kanban
+1. [Creating an Issue in Kanban](#61-creating-an-issue-in-kanban)
+2. [Creating a Branch for Development](#62-creating-a-branch-for-development)
+3. [Development in the Branch](#63-development-in-the-branch)
+4. [Commit and Push Changes](#64-commit-and-push-changes)
+5. [Create a Pull Request](#65-create-a-pull-request)
+6. [Creation and Execution of Tests for the Functionality](#66-creation-and-execution-of-tests-for-the-functionality)
+
+
+## 6.1 Creating an Issue in Kanban
 
 #### Accessing the Kanban Board:
 
@@ -490,11 +498,14 @@ Fusion change relevance: Show
 4.  Move the Issue to the **"Ready"** column on the Kanban board to indicate that it is ready to start.
     
 
-### 2. Creating a Branch for Development
+[Change Proposal Exercise](#6-change-proposal-exercise)
+or [Back to Index](#index)
+
+## 6.2 Creating a Branch for Development
 
 This can be done in several ways:
 
-#### 2.1. From GitHub (Graphical Interface):
+### 6.2.1 From GitHub (Graphical Interface):
 
 1.  Access the main page of the repository on GitHub.
     
@@ -505,7 +516,7 @@ This can be done in several ways:
 4.  Click **"Create branch"**.
     
 
-#### 2.2. From Visual Studio Code:
+### 6.2.2 From Visual Studio Code:
 
 1.  Open the project in Visual Studio Code.
     
@@ -516,7 +527,10 @@ This can be done in several ways:
 git checkout -b WI_Add_datasets_to_Favourites_list/feature_favourites_list
 ```
 
-### 3. Development in the Branch
+[Change Proposal Exercise](#6-change-proposal-exercise)
+or [Back to Index](#index)
+
+## 6.3 Development in the Branch
 
 #### Kanban Update:
 
@@ -535,8 +549,10 @@ git checkout -b WI_Add_datasets_to_Favourites_list/feature_favourites_list
     
 5.  Implement the logic for adding and removing favorites.
     
+[Change Proposal Exercise](#6-change-proposal-exercise)
+or [Back to Index](#index)
 
-### 4. Commit and Push Changes
+## 6.4 Commit and Push Changes
 
 #### Save Changes Locally:
 
@@ -562,8 +578,10 @@ git push origin WI_Add_datasets_to_Favourites_list/feature_favourites_list
 
 -   Confirm that the changes are correctly reflected in the corresponding branch.
     
+[Change Proposal Exercise](#6-change-proposal-exercise)
+or [Back to Index](#index)
 
-### 5. Create a Pull Request
+## 6.5 Create a Pull Request
 
 Once the changes are ready to be integrated into the main `develop` branch, create a Pull Request.
 
@@ -596,13 +614,14 @@ Closes #<issue number>
 2.  Once approved, wait for the workflow to merge it automatically into the `develop` branch.
     
 3.  Move the Issue to the **"Done"** column in Kanban.
-    
+  
 
-----------
+[Change Proposal Exercise](#6-change-proposal-exercise)
+or [Back to Index](#index)
 
-## Creation and Execution of Tests for the Functionality
+## 6.6 Creation and Execution of Tests for the Functionality
 
-### 1. Creating an Issue for Testing
+### 6.6.1 Creating an Issue for Testing
 
 #### Creating the Issue:
 
@@ -636,7 +655,7 @@ Fusion change relevance: Show
 3.  Move the Issue to the **"Ready"** column in the Kanban.
     
 
-### 2. Creating a Branch for Testing
+### 6.6.2 Creating a Branch for Testing
 
 #### From GitHub:
 
@@ -652,7 +671,7 @@ Fusion change relevance: Show
 git checkout -b WI_Test_Favourites_List/tests
 ```
 
-### 3. Test Development
+### 6.6.3 Test Development
 
 #### Implementation:
 
@@ -680,7 +699,7 @@ git checkout -b WI_Test_Favourites_List/tests
 -   Move the Issue to the **"In Progress"** column.
     
 
-### 4. Commit and Push Changes
+### 6.6.4 Commit and Push Changes
 
 1.  Commit the test changes as you progress:
     
@@ -697,7 +716,7 @@ git commit -m "feat: create unit tests"
 git push origin WI_Test_Favourites_List/tests
 ```
 
-### 5. Create a Pull Request
+### 6.6.5 Create a Pull Request
 
 Once the changes are ready to be integrated into the main `develop` branch, create a Pull Request.
 
@@ -728,6 +747,10 @@ Closes #<issue number>
 2.  Once approved, allow the workflow to merge it automatically into the `develop` branch.
     
 3.  Move the Issue to the **"Done"** column in Kanban.
+
+[Change Proposal Exercise](#6-change-proposal-exercise)
+or [Back to Index](#index)
+
 # 7. Conclusions and Future Work
 
 In this project, we have learned that, in addition to the importance of what is done, the key factor is how it is done. Throughout the development of the app, we have understood that evolution and change management are essential to adapting to new needs and challenges, as well as to constantly improving the user experience.
@@ -753,6 +776,7 @@ Looking ahead, several improvements are proposed that have not been implemented 
 
 In summary, this project has been a valuable learning experience both technically and in terms of teamwork, and the proposed improvements will help make the app even more useful and accessible to users in the future.
 
+[Back to Index](#index)
 
 # 8. AI Usage Declaration
 
