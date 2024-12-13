@@ -444,8 +444,288 @@ or [Back to Index](#index)
 
 # 6. Change Proposal Exercise
 
-[Back to Index](#index)
 
+The proposed change is as follows:  
+
+*As a user, I want to be able to add datasets to a "Favorites" list so that I can quickly access the datasets I use most frequently without having to search for them every time.*
+
+To implement it, follow these steps:
+
+### 1. Creating an Issue in Kanban
+
+#### Accessing the Kanban Board:
+
+-   Access the project Kanban board on GitHub.
+    
+
+#### Creating a New Issue:
+
+1.  Select the **"New Issue"** button.
+    
+2.  Fill in the information:
+    
+**Title:**
+
+`WI Favourite Datasets - feature add datasets to favorites list`
+
+**Description:**
+
+```
+**Summary:**
+Implement a feature allowing users to add datasets to a "Favorites" list for easy access.
+
+**Detailed Description:**
+- Allow users to click a "Favorite" button to add datasets to a list of favorites.
+- Display the list of favorites on the user profile page.
+- Allow the user to easily remove datasets from the favorites list.
+
+**Priority:** Medium
+Fusion change relevance: Show
+```
+
+3.  Assign the Issue to one or more people.
+    
+4.  Move the Issue to the **"Ready"** column on the Kanban board to indicate that it is ready to start.
+    
+
+### 2. Creating a Branch for Development
+
+This can be done in several ways:
+
+#### 2.1. From GitHub (Graphical Interface):
+
+1.  Access the main page of the repository on GitHub.
+    
+2.  Select the branch selector.
+    
+3.  Write the name of the new branch following the convention: `WI_Favourite_Datasets/feature_favourites_list`
+    
+4.  Click **"Create branch"**.
+    
+
+#### 2.2. From Visual Studio Code:
+
+1.  Open the project in Visual Studio Code.
+    
+2.  Create a new branch by executing the following command in the integrated terminal:
+    
+
+```
+git checkout -b WI_Add_datasets_to_Favourites_list/feature_favourites_list
+```
+
+### 3. Development in the Branch
+
+#### Kanban Update:
+
+-   Move the Issue to the **"In Progress"** column.
+    
+
+#### Implementation:
+
+1.  Design and code the functionality defined in the Issue.
+    
+2.  Add the "Favorite" button to the datasets.
+    
+3.  Create a database table to store the favorites information.
+    
+4.  Update the user profile interface to display the list of favorites.
+    
+5.  Implement the logic for adding and removing favorites.
+    
+
+### 4. Commit and Push Changes
+
+#### Save Changes Locally:
+
+1.  Make commits as changes are made with a descriptive message:  
+    An example would be:
+    
+
+```
+git add .
+git commit -m "feat: Add 'Favorite' button and backend logic"
+```
+
+#### Push Changes to GitHub:
+
+1.  Push the commits to the remote branch with the command:
+    
+
+```
+git push origin WI_Add_datasets_to_Favourites_list/feature_favourites_list
+```
+
+#### Verify on GitHub:
+
+-   Confirm that the changes are correctly reflected in the corresponding branch.
+    
+
+### 5. Create a Pull Request
+
+Once the changes are ready to be integrated into the main `develop` branch, create a Pull Request.
+
+#### Creating the Pull Request:
+
+1.  Go to the repository page on GitHub and select the functionality branch.
+    
+2.  Click **"Compare & pull request"**.
+    
+3.  Complete the title with:
+    
+
+`show-WI Favourite Datasets - feature favourite list`
+
+4.  To ensure  that the Issue is automatically closed once the PR is merged, add in the PR description:
+ 
+
+```
+Closes #<issue number>
+```
+
+    
+5.  Move the Issue to the **"Pending"** column in the Kanban.
+    
+
+#### PR Analysis and Merge:
+
+1.  Allow the automatic workflows to analyze the Pull Request.
+    
+2.  Once approved, wait for the workflow to merge it automatically into the `develop` branch.
+    
+3.  Move the Issue to the **"Done"** column in Kanban.
+    
+
+----------
+
+## Creation and Execution of Tests for the Functionality
+
+### 1. Creating an Issue for Testing
+
+#### Creating the Issue:
+
+1.  Select **"New Issue"** and complete the information:
+    
+
+**Title:**
+
+`WI Favourite Datasets - feature create tests`
+
+**Description:**
+
+```
+**Summary:**
+Validate the functionality of adding and managing datasets in the "Favorites" list.
+
+**Detailed Description:**
+- Test the addition of datasets to the favorites list.
+- Validate the display of favorites in the user profile.
+- Test the removal of datasets from the favorites list.
+- Ensure data persistence in the database.
+- Verify UI interactions for adding and removing favorites.
+- Confirm API responses for favorite-related operations.
+
+**Priority:** Medium
+Fusion change relevance: Show
+```
+
+2.  Assign the Issue to one or more people.
+    
+3.  Move the Issue to the **"Ready"** column in the Kanban.
+    
+
+### 2. Creating a Branch for Testing
+
+#### From GitHub:
+
+1.  Create a new branch following the convention: `WI_Test_Favourites_List/create_tests`
+    
+
+#### From Visual Studio Code:
+
+1.  Execute:
+    
+
+```
+git checkout -b WI_Test_Favourites_List/tests
+```
+
+### 3. Test Development
+
+#### Implementation:
+
+1.  Design unit tests for the functionality.
+    
+2.  Create integration tests to validate:
+    
+    -   Addition of favorites.
+        
+    -   Removal of favorites.
+        
+    -   Display of favorites in the profile.
+        
+    -   Verify data persistence in the database.
+        
+    -   Validate API responses for favorite-related operations.
+        
+3.  Design Selenium tests.
+    
+4.  Design Locust tests.
+    
+
+#### Kanban Update:
+
+-   Move the Issue to the **"In Progress"** column.
+    
+
+### 4. Commit and Push Changes
+
+1.  Commit the test changes as you progress:
+    
+
+```
+git add .
+git commit -m "feat: create unit tests"
+```
+
+2.  Push the changes:
+    
+
+```
+git push origin WI_Test_Favourites_List/tests
+```
+
+### 5. Create a Pull Request
+
+Once the changes are ready to be integrated into the main `develop` branch, create a Pull Request.
+
+#### Creating the Pull Request:
+
+1.  Go to the repository page on GitHub and select the functionality branch.
+    
+2.  Click **"Compare & pull request"**.
+    
+3.  Complete the title with:
+    
+
+`show-WI Favourite Datasets - create tests`
+
+4.   To ensure that the Issue is automatically closed once the PR is merged, add in the PR description:
+    
+```
+Closes #<issue number>
+```
+
+5.  Move the Issue to the **"Pending"** column in the Kanban.
+    
+
+#### PR Analysis and Merge:
+
+1.  Allow the automatic workflows to analyze the Pull Request.
+    
+2.  Once approved, allow the workflow to merge it automatically into the `develop` branch.
+    
+3.  Move the Issue to the **"Done"** column in Kanban.
 # 7. Conclusions and Future Work
 
 
