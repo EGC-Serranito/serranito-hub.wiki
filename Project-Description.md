@@ -209,7 +209,7 @@ Pull requests (PRs) are essential for integrating changes into the main branches
 
 ### Types of PRs
 * **ship**: It is used for routine changes in development branches. In these cases, it is not necessary to create a _pull request_, since the changes are applied directly to the integration branch. However, if a minor change needs some commits in order to maintain commit atomicity, you can create a ship Pull Request and acept it. Minimal automatic _CI_ validations can be configured to verify basic changes.
-* **show**: It is used to merge development branches with the continuous integration branch `develop` in easy or intermediate level tasks. Here a _pull request_ is required with more stringent automatic _CI_ validations, ensuring that the implementation is consistent and correct before integration. They can be merged both automatically or by you. If time passes and noone merges it or automerge does not work, you can merge it by your own.
+* **show**: It is used to merge development branches with the continuous integration branch `develop` in easy or intermediate level tasks. Here a _pull request_ is required with more stringent automatic _CI_ validations, ensuring that the implementation is consistent and correct before integration. They can be merged both automatically or by you.
 * **ask**: It is used in merging development branches with the continuous integration branch for tasks of high or intermediate complexity, as well as in any merge of `develop` with the `main`  production branch. In these cases, _CI_ validations must be completed successfully and a review by the work team is necessary, with a minimum of one review recommended and even two to ensure the quality of the code before final integration.
 
 ### Automated Issue Closure
