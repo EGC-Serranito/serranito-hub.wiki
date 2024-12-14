@@ -24,17 +24,17 @@ Grupo 1
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Calero López, Marina](https://github.com/marcallop7) | HH | 20 | 496 | 6 | II | View User Profile and Create Wiki |
-[De los Santos Barrera, Elena](https://github.com/eledebar) | HH | XX | YY | ZZ | II | Tag Cloud and Create Wiki |
-[García Carballo, Juan](https://github.com/JuaniniGC) | HH | XX | YY | ZZ | II | Rate Datasets |
-[García Escudero, Ángel](https://github.com/Angelgares) | HH | XX | YY | ZZ | II | Upload, analyse and repair UVL |
-[García Rivero, Andrés Francisco](https://github.com/andgarriv) | HH | XX | YY | ZZ | II | Improve UI |
-[Galván Cancio, Daniel](https://github.com/Dangalcan) | HH | XX | YY | ZZ | II | New testcases | 
-[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | HH | XX | YY | ZZ | II | UVL editor |
-[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | HH | XX | YY | ZZ | II | Download all dataset and Fakenodo  |
-[Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | XX | YY | ZZ | II |  Sign up validation |
-[Robles Russo, Eduardo](https://github.com/edurobrus) | HH | XX | YY | ZZ | II | Bot integration |
-[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | HH | XX | YY | ZZ | II | Dashboard |
+[Calero López, Marina](https://github.com/marcallop7) | HH | 20 | 496 | 6 | 8 | View User Profile and Create Wiki |
+[De los Santos Barrera, Elena](https://github.com/eledebar) | HH | 15 | 895 | ZZ | 4 | Tag Cloud and Create Wiki |
+[García Carballo, Juan](https://github.com/JuaniniGC) | HH | 28 | 837 | ZZ | 2 | Rate Datasets |
+[García Escudero, Ángel](https://github.com/Angelgares) | HH | 13 | 457 | ZZ | 2 | Upload, analyse and repair UVL |
+[García Rivero, Andrés Francisco](https://github.com/andgarriv) | HH | 29 | 1526 | ZZ | 6 | Improve UI |
+[Galván Cancio, Daniel](https://github.com/Dangalcan) | HH | 64 | 2560 | ZZ | 6 | New testcases | 
+[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | HH | 32 | 2251 | ZZ | 3 | UVL editor |
+[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | HH | 41 | 14718 | ZZ | 4 | Download all dataset and Fakenodo  |
+[Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | 5 | 320 | ZZ | 2 |  Sign up validation |
+[Robles Russo, Eduardo](https://github.com/edurobrus) | HH | 64 | 9513 | ZZ | 5 | Bot integration |
+[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | HH | 38 | 1677 | ZZ | 2 | Dashboard |
 TOTAL | tHH  | tXX | tYY | tZZ | tII | 
 
 
@@ -44,7 +44,7 @@ The table contains information about each project member and the total as follow
 * LoC (lines of code): only count lines produced by the team and not those that already existed or those produced by including third-party code. You can see it [here.](https://github.com/EGC-Serranito/serranito-hub/graphs/contributors)
 * Test: only count new tests performed by the team. You can see it [here.](https://github.com/EGC-Serranito/serranito-hub/issues?q=is%3Aissue+label%3Atest)
 * Issues: only count issues managed within the project and that have been managed by the team. You can see it [here](https://github.com/EGC-Serranito/serranito-hub/issues?q=is%3Aissue++) by filtering by the _author_ you want to see.
-* Work Item: main WI that the project member has taken charge of. You can see it [here](https://github.com/EGC-Serranito/serranito-hub/graphs/contributors)
+* Work Item: main WI that the project member has taken charge of. You can see it [here](https://github.com/EGC-Serranito/serranito-hub/wiki/Project-Description#321-issues-policy)
 
 _**Note**_: To see the wiki commits click [here.](https://github.com/EGC-Serranito/serranito-hub/wiki/_history)
 
