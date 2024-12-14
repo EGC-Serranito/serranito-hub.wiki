@@ -113,9 +113,9 @@ The following tools were approved for effective communication and documentation:
 
 | Agreement | Description |
 | ------------- | ------------- |
-|2024-01-01| Initial priorities were established  |
-|2024-01-02| Short-term objectives were clearly defined   |
-|2024-01-03| Work Items (WIs) were assigned, and communication strategies were planned to ensure efficient teamwork as the project progresses  |
+|2024-01-01 | Initial priorities were established  |
+|2024-01-02 | Short-term objectives were clearly defined   |
+|2024-01-03 | Work Items (WIs) were assigned, and communication strategies were planned to ensure efficient teamwork as the project progresses  |
 
 [Back to Menutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
 
