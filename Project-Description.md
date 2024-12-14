@@ -40,11 +40,14 @@ TOTAL | tHH  | tXX | tYY | tZZ | tII |
 
 The table contains information about each project member and the total as follows:
 * Hours: number of hours spent on the project
-* Commits: only count commits made by team members, not previous commits
-* LoC (lines of code): only count lines produced by the team and not those that already existed or those produced by including third-party code
-* Test: only count new tests performed by the team
-* Issues: only count issues managed within the project and that have been managed by the team
-* Work Item: main WI that the project member has taken charge of
+* Commits: only count commits made by team members, not previous commits. You can see it [here.](https://github.com/EGC-Serranito/serranito-hub/graphs/contributors)
+* LoC (lines of code): only count lines produced by the team and not those that already existed or those produced by including third-party code. You can see it [here.](https://github.com/EGC-Serranito/serranito-hub/graphs/contributors)
+* Test: only count new tests performed by the team. You can see it [here.](https://github.com/EGC-Serranito/serranito-hub/issues?q=is%3Aissue+label%3Atest)
+* Issues: only count issues managed within the project and that have been managed by the team. You can see it [here](https://github.com/EGC-Serranito/serranito-hub/issues?q=is%3Aissue++) by filtering by the _author_ you want to see.
+* Work Item: main WI that the project member has taken charge of. You can see it [here](https://github.com/EGC-Serranito/serranito-hub/graphs/contributors)
+
+_**Note**_: To see the wiki commits click [here.](https://github.com/EGC-Serranito/serranito-hub/wiki/_history)
+
 
 [Back to Index](#index)
 
