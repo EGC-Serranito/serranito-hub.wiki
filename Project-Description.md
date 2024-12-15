@@ -24,7 +24,7 @@ Grupo 1
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Calero López, Marina](https://github.com/marcallop7) | 37 | 21 | 711 | 6 | 8 | View User Profile and Create Wiki |
+[Calero López, Marina](https://github.com/marcallop7) | 37 | 22 | 712 | 6 | 8 | View User Profile and Create Wiki |
 [De los Santos Barrera, Elena](https://github.com/eledebar) | HH | 34 | 1278 | 8 | 6 | Tag Cloud and Create Wiki |
 [García Carballo, Juan](https://github.com/JuaniniGC) | 30 | 28 | 837 | 7 | 2 | Rate Datasets |
 [García Escudero, Ángel](https://github.com/Angelgares) | HH | 13 | 457 | ZZ | 1 | Upload, analyse and repair UVL |
