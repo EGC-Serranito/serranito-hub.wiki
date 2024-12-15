@@ -308,7 +308,7 @@ When exploring the datasets, the name of the user who uploaded them is displayed
 
   The bot can interact with several features:
 
-   - **flamapy**: The bot sends a message based on the flamapy model, validating and checking the request.
+   - **Flamapy**: The bot sends a message based on the flamapy model, validating and checking the request.
    - **Hub Stats**: Users can access statistics related to UVLHub.
    - **Fakenodo**: The bot checks if the connection to Fakenodo is active or not.
    - **Dataset**: The bot fetches and provides detailed information about the user's datasets. The message includes dataset titles, descriptions, publication types, DOIs, and downloadable files in UVL format. Each dataset will be accompanied by a detailed list of features and constraints, with download links for each file.
