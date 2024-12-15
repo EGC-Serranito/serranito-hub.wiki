@@ -24,17 +24,17 @@ Grupo 1
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Calero López, Marina](https://github.com/marcallop7) | HH | 21 | 711 | 6 | 8 | View User Profile and Create Wiki |
+[Calero López, Marina](https://github.com/marcallop7) | 37 | 21 | 711 | 6 | 8 | View User Profile and Create Wiki |
 [De los Santos Barrera, Elena](https://github.com/eledebar) | HH | 34 | 1278 | 8 | 6 | Tag Cloud and Create Wiki |
-[García Carballo, Juan](https://github.com/JuaniniGC) | HH | 28 | 837 | ZZ | 2 | Rate Datasets |
+[García Carballo, Juan](https://github.com/JuaniniGC) | 30 | 28 | 837 | 7 | 2 | Rate Datasets |
 [García Escudero, Ángel](https://github.com/Angelgares) | HH | 13 | 457 | ZZ | 1 | Upload, analyse and repair UVL |
-[García Rivero, Andrés Francisco](https://github.com/andgarriv) | HH | 29 | 1526 | ZZ | 6 | Improve UI |
+[García Rivero, Andrés Francisco](https://github.com/andgarriv) | 36 | 29 | 1526 | 6 | 6 | Improve UI |
 [Galván Cancio, Daniel](https://github.com/Dangalcan) | 53 | 64 | 2560 | 36 | 6 | New testcases | 
-[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | HH | 32 | 2251 | ZZ | 3 | UVL editor |
-[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | HH | 41 | 14718 | ZZ | 4 | Download all dataset and Fakenodo  |
+[Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 40 | 32 | 2251 | 8 | 3 | UVL editor |
+[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | 40 | 42 | 2029 | 23 | 5 | Download all dataset and Fakenodo  |
 [Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | 11 | 506 | ZZ | 2 |  Sign up validation |
-[Robles Russo, Eduardo](https://github.com/edurobrus) | HH | 74 | 9539 | ZZ | 6 | Bot integration |
-[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | HH | 38 | 1677 | ZZ | 2 | Dashboard |
+[Robles Russo, Eduardo](https://github.com/edurobrus) | 47 | 74 | 9539 | 28 | 6 | Bot integration |
+[Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 37 | 38 | 1677 | 14 | 2 | Dashboard |
 TOTAL | tHH  | tXX | tYY | tZZ | tII | 
 
 
