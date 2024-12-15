@@ -31,7 +31,7 @@ Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 [García Rivero, Andrés Francisco](https://github.com/andgarriv) | 36 | 29 | 1526 | 6 | 6 | Improve UI |
 [Galván Cancio, Daniel](https://github.com/Dangalcan) | 53 | 64 | 2560 | 36 | 6 | New testcases | 
 [Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 40 | 32 | 2251 | 8 | 3 | UVL editor |
-[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | 40 | 42 | 2029 | 23 | 5 | Download all dataset and Fakenodo  |
+[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | 40 | 42 | 14.754 | 23 | 5 | Download all dataset and Fakenodo  |
 [Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | 11 | 506 | ZZ | 2 |  Sign up validation |
 [Robles Russo, Eduardo](https://github.com/edurobrus) | 47 | 74 | 9539 | 28 | 6 | Bot integration |
 [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 37 | 38 | 1677 | 14 | 2 | Dashboard |
