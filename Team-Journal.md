@@ -35,11 +35,11 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 
 |Statistics|
 |-|
-|Total meetings: 5|
+|Total meetings: 6|
 |Total face-to-face meetings: 3|
-|Total virtual meetings: 2|
+|Total virtual meetings: 3|
 |Total time spent in face-to-face meetings: 2h 32min|
-|Total time spent in virtual meetings: 1h 42min|
+|Total time spent in virtual meetings: 2h 42min|
 
 
 
@@ -49,7 +49,7 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 3. [Minutes 2024-03](#minutes-2024-03)  
 4. [Minutes 2024-04](#minutes-2024-04)  
 5. [Minutes 2024-05](#minutes-2024-05)  
-
+6. [Minutes 2024-06](#minutes-2024-06)  
 
 ## Minutes 2024-01
 
@@ -335,5 +335,58 @@ The tutor clarified that Work Items are included when talking about issue manage
 | 2024-05-02 | It was confirmed that no project modifications can be made after milestone 1 registration. |
 | 2024-05-03 | Test data will be added to the deployment environment for proper system validation. |
 | 2024-05-04 | A new template for Work Item (WI) issues will be created as per the tutor’s feedback, in addition to the existing Bug Report template. |
+
+
+## Minutes 2024-06
+
+### Date  
+- **December 15, 2024 - 4:20 PM**  
+- **Mode:** Discord  
+
+### Participants  
+
+#### Serranito-hub-1  
+- Marina Calero López  
+- Elena de los Santos Barrera  
+- Daniel Galván Cancio  
+- Lucas Manuel Herencia Solís  
+- Eduardo Robles Russo  
+- Isaac Solís Padilla  
+
+#### Serranito-hub-2  
+- Juan García Carballo  
+- Ángel García Escudero  
+- Andrés Francisco García Rivero  
+- Jorge Muñoz Rodríguez  
+- Alejandro Pérez Santiago  
+
+### Meeting Objective  
+
+The purpose of this meeting was to check that everything is working correctly and to hand over the project.
+
+
+### Topics Discussed  
+
+1. **Start of the meeting**. With the attendance of all members of both working teams, serranito-hub-1 and serranito-hub-2, the project closure meeting begins.
+
+2. **Validate that the deployed version of docker works:**
+One of the team members' work item depends on installing some npm dependencies. Docker has been tested on another team member's computer to see that it works so it can be deployed definitively.
+
+3. **Each member says the number of hours and tests they have done:**
+This is done to make it easier to fill out the information table found in the project description section of the repository wiki.
+
+4. **Dockerfile configuration**. For the proper functioning of the application, it is necessary to integrate the npm dependencies as well as:
+    - Update of the Dockerfile files to integrate the new required dependencies.
+    - Resolution of conflicts caused by the creation of the file.
+
+
+### Agreement  
+
+| Agreement | Description |
+| --------------- | ----------- |
+| 2024-06-01 | The Serranito-hub-1 team has decided to have everything they ask for for the M3 today. |
+| 2024-06-02 | The team has decided not to touch any more code starting on Monday. |
+| 2024-06-03 | The team has decided to deploy the latest version deployed on Sunday night. |
+| 2024-06-04 | The team has decided to have everything ready by Tuesday 17th at the latest. |
 
 [Back to Minutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
