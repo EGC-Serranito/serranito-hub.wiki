@@ -35,7 +35,7 @@ Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 [Pérez Santiago, Alejandro](https://github.com/alepez12) | 28 | 11 | 506 | 19 | 2 |  Sign up validation |
 [Robles Russo, Eduardo](https://github.com/edurobrus) | 47 | 74 | 9539 | 28 | 6 | Bot integration |
 [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 37 | 38 | 1677 | 14 | 2 | Dashboard |
-TOTAL | 431 | 413 | 27910 | 159 | 48 | 
+TOTAL | 431 | 413 | 28043 | 159 | 48 | 
 
 
 The table contains information about each project member and the total as follows:
