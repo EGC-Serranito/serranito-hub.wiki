@@ -24,18 +24,18 @@ Grupo 1
 
 Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Calero López, Marina](https://github.com/marcallop7) | 37 | 22 | 712 | 6 | 8 | View User Profile and Create Wiki |
-[De los Santos Barrera, Elena](https://github.com/eledebar) | 40| 34 | 1278 | 8 | 6 | Tag Cloud and Create Wiki |
+[Calero López, Marina](https://github.com/marcallop7) | 37 | 21 | 711 | 6 | 8 | View User Profile and Create Wiki |
+[De los Santos Barrera, Elena](https://github.com/eledebar) | 40| 34 | 1278 | 8 | 5 | Tag Cloud and Create Wiki |
 [García Carballo, Juan](https://github.com/JuaniniGC) | 30 | 28 | 837 | 7 | 2 | Rate Datasets |
-[García Escudero, Ángel](https://github.com/Angelgares) | HH | 13 | 457 | ZZ | 1 | Upload, analyse and repair UVL |
-[García Rivero, Andrés Francisco](https://github.com/andgarriv) | 36 | 29 | 1526 | 6 | 6 | Improve UI |
-[Galván Cancio, Daniel](https://github.com/Dangalcan) | 53 | 64 | 2560 | 36 | 6 | New testcases | 
+[García Escudero, Ángel](https://github.com/Angelgares) | 42 | 31 | 4879 | 4 | 2 | Upload, analyse and repair UVL |
+[García Rivero, Andrés Francisco](https://github.com/andgarriv) | 36 | 30 | 1635 | 6 | 6 | Improve UI |
+[Galván Cancio, Daniel](https://github.com/Dangalcan) | 53 | 66 | 2568 | 36 | 6 | New testcases | 
 [Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 40 | 32 | 2251 | 8 | 3 | UVL editor |
-[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | 40 | 42 | 2029 | 23 | 5 | Download all dataset and Fakenodo  |
-[Pérez Santiago, Alejandro](https://github.com/alepez12) | HH | 11 | 506 | ZZ | 2 |  Sign up validation |
+[Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | 40 | 43 | 2029 | 23 | 5 | Download all dataset and Fakenodo  |
+[Pérez Santiago, Alejandro](https://github.com/alepez12) | 28 | 11 | 506 | 19 | 2 |  Sign up validation |
 [Robles Russo, Eduardo](https://github.com/edurobrus) | 47 | 74 | 9539 | 28 | 6 | Bot integration |
 [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 37 | 38 | 1677 | 14 | 2 | Dashboard |
-TOTAL | tHH  | tXX | tYY | tZZ | tII | 
+TOTAL | 429  | 408 | 27910 | 159 | 47 | 
 
 
 The table contains information about each project member and the total as follows:
@@ -56,7 +56,7 @@ The Serranito-Hub project is developed using an agile methodology, which favors 
 
 The project follows a series of structured policies to ensure an organized and efficient development process. The **Issues Policy** establishes that each task must be assigned to one or more team members and must include labels indicating the degree of difficulty, importance for merging changes, and task priority. In addition, detailed templates are used to report incidents and changes, which helps to gather essential information for problem resolution. As for the **Branching Policy**, a structured model is followed with main branches such as `main` for production releases and `develop` for continuous integration and testing. Feature branches follow a specific naming convention to ensure clarity and facilitate collaborative work. The **Commits Policy** structures commit messages into types such as `feat` for new features, `fix` for corrections, and other types that help maintain code traceability and clarity. Finally, the **Pull Requests Policy** defines three types of PRs (`ship`, `show`, `ask`), which vary according to the complexity of the task and require reviews by the team before integration into the main branches.
 
-The Serranito-Hub project interacts with several internal and external subsystems that complement its functionalities. **GitHub Actions** automates testing, deployment, and continuous integration, ensuring that every code change goes through a validation process before being integrated into the main branch. **Codacy** is used to perform static analysis of the code and ensure it meets quality standards. **Vagrant** maintains a homogeneous development environment between team members, avoiding compatibility issues. The **Fakenodo API** provides mock data to facilitate testing and experiments without relying on real data. **CronJob** allows you to automate repetitive tasks at scheduled intervals, and **Render** is used to deploy the system into production.
+The Serranito-Hub project interacts with several internal and external subsystems that complement its functionalities. **GitHub Actions** automates testing, deployment, and continuous integration, ensuring that every code change goes through a validation process before being integrated into the main branch. **Codacy** is used to perform static analysis of the code and ensure it meets quality standards. **Vagrant** maintains a homogeneous development environment between team members, avoiding compatibility issues. The **Fakenodo API** provides mock data to facilitate testing and experiments without relying on real data. **CronJob** allows you to automate tasks at scheduled intervals, and **Render** is used to deploy the system into production.
 
 Within the project, several significant changes have been made including improved user profile visualization, the implementation of a "Tag Cloud", a dataset rating system, and the loading, analysis, and repair of UVL (User Verification Layer). In addition, work has been done on improving the user interface, creating new test cases, improving rosemary CLI, integrating bots and a dashboard. These changes represent the ongoing evolution of the project to adapt to user needs and improve its functionality.
 
@@ -210,7 +210,12 @@ Pull requests (PRs) are essential for integrating changes into the main branches
 ### Types of PRs
 * **ship**: It is used for routine changes in development branches. In these cases, it is not necessary to create a _pull request_, since the changes are applied directly to the integration branch. However, if a minor change needs some commits in order to maintain commit atomicity, you can create a ship Pull Request and acept it. Minimal automatic _CI_ validations can be configured to verify basic changes.
 * **show**: It is used to merge development branches with the continuous integration branch `develop` in easy or intermediate level tasks. Here a _pull request_ is required with more stringent automatic _CI_ validations, ensuring that the implementation is consistent and correct before integration. They can be merged both automatically or by you.
-* **ask**: It is used in merging development branches with the continuous integration branch for tasks of high or intermediate complexity, as well as in any merge of `develop` with the `main`  production branch. In these cases, _CI_ validations must be completed successfully and a review by the work team is necessary, with a minimum of one review recommended and even two to ensure the quality of the code before final integration.
+
+* **ask**: It is used in merging development branches with the continuous integration branch for tasks of high or intermediate complexity, as well as in any merge of `develop` with the `main` production branch. In these cases, _CI_ validations must be completed successfully and a review by the work team is necessary, with a minimum of one review recommended and even two to ensure the quality of the code before final integration.
+
+To automate the process of pull request shows, a workflow has been created to handle the merging of this type of pull request. It verifies that all code validation and standard checks are met and ensures that the pull request has been open for at least 6 hours. This approach allows any team member to review the changes before they are automatically merged into the continuous integration branch.
+
+On the other hand, to automate the process of pull request asks, a workflow has been created to handle the merging of this type of pull request. It verifies that all code validation and standard checks are met, that it has been approved by a team member, and that it has been open for at least 2 hours. This ensures that any team member has the opportunity to review the changes before they are automatically merged into the continuous integration branch.
 
 ### Automated Issue Closure
 To link and automatically close issues, include the following in the PR description:
@@ -241,7 +246,7 @@ The Serranito-hub project does not operate in isolation, but interacts with seve
 
  - **Fakenodo API**: Provides simulated data to facilitate testing and experimentation. The generated datasets allow users to practice analysis and testing without relying on real data, ensuring flexibility.
 
- - **CronJob**: Is a scheduled task that runs automatically on a Unix or Unix-based system, using the cron service. This service allows users or system administrators to automate repetitive tasks at specified intervals, such as running scripts, performing backups, sending emails, or cleaning up temporary files.
+ - **CronJob**: It is used to create scheduled tasks that run automatically. In our case, six tasks have been created to execute the workflows for auto-merging pull requests. These tasks are scheduled to run daily at 12:00 AM, 8:00 AM, and 4:00 PM. Each task sends a POST request to the project's endpoint using the GitHub API, sending a JSON payload with the corresponding "repository_dispatch" name.
 
  - **Render**: Is the tool that has been used to deploy the system during its production.
 
@@ -401,7 +406,7 @@ Flask is a lightweight and minimalist web framework for developing web applicati
 
 Zenodo is a data storage and distribution platform for scientific publications, which allows researchers and scientists to share, archive and access research data, academic publications, technical reports and other types of scholarly materials. Zenodo is designed to facilitate data sharing and improve the visibility of research on a global level. It is an open and free initiative, supported by CERN (European Organization for Nuclear Research), and has become one of the most popular platforms for storing open access research resources.
 
-### Vanguart
+### Vagrant
 
 Vagrant is a virtualization and development environment management tool that enables developers to easily and efficiently create and manage virtual machines (VMs). Vagrant was designed to simplify the creation and maintenance of consistent development environments, ensuring that the local development environment is similar to the production environment, facilitating team collaboration and dependency management.
 
@@ -565,7 +570,7 @@ or [Back to Index](#index)
     
 
 ```
-git add .
+git add *
 git commit -m "feat: Add 'Favorite' button and backend logic"
 ```
 
