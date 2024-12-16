@@ -12,9 +12,9 @@ Group 1
 
 # Members
 
-This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
+This team has been colaboration into 2 teams, serranito-hub-1 and serranito-hub-2.
 
-| Members Serranito-hub-1 |
+| serranito-hub-1 members |
 |------|
 | [Calero López, Marina](https://github.com/marcallop7) |
 | [De los Santos Barrera, Elena](https://github.com/eledebar) | 
@@ -23,7 +23,7 @@ This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
 | [Robles Russo, Eduardo](https://github.com/edurobrus) | 
 | [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 
 
-|Members Serranito-hub-2|   
+| serranito-hub-2 members|   
 |------|
 | [García Carballo, Juan](https://github.com/JuaniniGC)  | 
   | [García Escudero, Ángel](https://github.com/Angelgares) (coordinator)     | 
