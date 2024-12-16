@@ -29,13 +29,13 @@ Teams Members| Hours | Commits | LoC | Test | Issues | Work Item |
 [García Carballo, Juan](https://github.com/JuaniniGC) | 30 | 28 | 837 | 7 | 2 | Rate Datasets |
 [García Escudero, Ángel](https://github.com/Angelgares) | 42 | 31 | 4879 | 4 | 2 | Upload, analyse and repair UVL |
 [García Rivero, Andrés Francisco](https://github.com/andgarriv) | 36 | 30 | 1635 | 6 | 6 | Improve UI |
-[Galván Cancio, Daniel](https://github.com/Dangalcan) | 53 | 66 | 2568 | 36 | 6 | New testcases | 
+[Galván Cancio, Daniel](https://github.com/Dangalcan) | 53 | 69 | 2577 | 36 | 6 | New testcases | 
 [Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 42 | 37 | 2384 | 8 | 4 | UVL editor |
 [Muñoz Rodríguez, Jorge](https://github.com/jormunrod) | 40 | 43 | 2029 | 23 | 5 | Download all dataset and Fakenodo  |
 [Pérez Santiago, Alejandro](https://github.com/alepez12) | 28 | 11 | 506 | 19 | 2 |  Sign up validation |
 [Robles Russo, Eduardo](https://github.com/edurobrus) | 47 | 74 | 9539 | 28 | 6 | Bot integration |
 [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 37 | 38 | 1677 | 14 | 2 | Dashboard |
-TOTAL | 431 | 413 | 28043 | 159 | 48 | 
+TOTAL | 431 | 416 | 28052 | 159 | 48 | 
 
 
 The table contains information about each project member and the total as follows:
