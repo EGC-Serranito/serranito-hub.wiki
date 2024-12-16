@@ -12,21 +12,21 @@ This document records the minutes of key meetings for the **serranito-hub** proj
 
 # Members
 
-This team has been colaboration into 2 teams, serranito-hub1 and serranito-hub2.
+This team has been colaboration into 2 teams, serranito-hub-1 and serranito-hub-2.
 
-| Members Serranito-hub-1 |  
+| serranito-hub-1 members |  
 |------|
 | [Calero López, Marina](https://github.com/marcallop7) |  
 | [De los Santos Barrera, Elena](https://github.com/eledebar) | 
-| [Galván Cancio, Daniel](https://github.com/Dangalcan) |  
+| [Galván Cancio, Daniel](https://github.com/Dangalcan) (coordinator) |  
 | [Herencia Solís, Lucas Manuel](https://github.com/luchersol) | 
 | [Robles Russo, Eduardo](https://github.com/edurobrus) | 
 | [Solís Padilla, Isaac](https://github.com/IsaacSolisPadilla) | 
 
-|Members Serranito-hub-2|   
+| serranito-hub-2 members |   
 |------|
 | [García Carballo, Juan](https://github.com/JuaniniGC)  |  
-  | [García Escudero, Ángel](https://github.com/Angelgares)      |  
+  | [García Escudero, Ángel](https://github.com/Angelgares) (coordinator)    |  
   | [García Rivero, Andrés Francisco](https://github.com/andgarriv) |  
   | [Muñoz Rodríguez, Jorge](https://github.com/jormunrod)   |  
   | [Pérez Santiago, Alejandro](https://github.com/alepez12)   |  
@@ -384,9 +384,10 @@ This is done to make it easier to fill out the information table found in the pr
 
 | Agreement | Description |
 | --------------- | ----------- |
-| 2024-06-01 | The Serranito-hub-1 team has decided to have everything they ask for for the M3 today. |
-| 2024-06-02 | The team has decided not to touch any more code starting on Monday. |
-| 2024-06-03 | The team has decided to deploy the latest version deployed on Sunday night. |
-| 2024-06-04 | The team has decided to have everything ready by Tuesday 17th at the latest. |
+| 2024-06-01 | Serranito-hub-1 team has decided to complete all M3 requirements today |
+| 2024-06-02 | Serranito-hub-2 team has decided to complete all M3 requirements throughout Monday |
+| 2024-06-03 | The team has decided not to make any further code changes starting Tuesday |
+| 2024-06-04 | The team has decided to deploy the latet version by Sunday night |
+| 2024-06-05 | The team has decided to have everything finalized by Tuesday, June 17th, at the latest |
 
 [Back to Minutes Index](#minutes-of-agreements-from-meetings-in-which-important-decisions-were-made)
